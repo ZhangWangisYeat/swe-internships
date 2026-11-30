@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-29T17:59:31.844Z",
+  "generatedAt": "2026-11-30T00:30:32.547Z",
   "sourceRepo": "Summer2027-Internships",
   "counts": {
-    "upstreamTotal": 17682,
-    "afterActive": 5302,
-    "afterDegree": 5296,
-    "afterCategory": 1650,
+    "upstreamTotal": 17643,
+    "afterActive": 5296,
+    "afterDegree": 5290,
+    "afterCategory": 1649,
     "afterCycle": 1269,
-    "verifiedOpen": 866,
-    "unverified": 375,
+    "verifiedOpen": 895,
+    "unverified": 346,
     "closedRemoved": 28,
     "emitted": 1241,
-    "withSkills": 872
+    "withSkills": 882
   },
   "tiers": {
     "T1": 341,
@@ -19,46 +19,41 @@
     "T3": 509
   },
   "verification": {
-    "attempted": 1240,
+    "attempted": 433,
     "byAdapter": {
       "cache": {
-        "open": 29,
+        "open": 836,
         "closed": 0,
         "unknown": 0
       },
       "greenhouse": {
-        "open": 158,
+        "open": 0,
         "closed": 0,
         "unknown": 5
       },
       "ashby": {
-        "open": 110,
+        "open": 0,
         "closed": 1,
         "unknown": 0
       },
-      "lever": {
-        "open": 42,
-        "closed": 0,
-        "unknown": 0
-      },
       "smartrecruiters": {
-        "open": 19,
+        "open": 0,
         "closed": 6,
         "unknown": 0
       },
-      "workday": {
-        "open": 59,
-        "closed": 0,
-        "unknown": 333
-      },
       "generic": {
-        "open": 449,
+        "open": 4,
         "closed": 21,
-        "unknown": 37
+        "unknown": 36
+      },
+      "workday": {
+        "open": 55,
+        "closed": 0,
+        "unknown": 305
       }
     },
-    "durationMs": 174815,
-    "skippedFresh": 29
+    "durationMs": 118170,
+    "skippedFresh": 836
   },
   "diff": {
     "newIds": [],
@@ -93,10 +88,7 @@
       "94a72a59-20ae-4fcc-a654-f08453eb1a00"
     ],
     "closedUpstreamIds": [
-      "4e073760-48f3-439e-ba80-07bb70e5b6de",
-      "7fe913ae-a03d-465d-bb0d-53351103d575",
-      "6244dbb0-e314-486b-b2c6-143c829bd211",
-      "d6c24595-0dd3-449f-b0ae-d13e256fc740"
+      "284cb7c3-3b6e-4bc3-8271-c566bcd82aa2"
     ],
     "pastTermIds": [],
     "otherRemovedIds": []
