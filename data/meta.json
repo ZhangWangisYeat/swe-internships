@@ -1,86 +1,71 @@
 {
-  "generatedAt": "2026-12-09T05:56:57.130Z",
+  "generatedAt": "2026-12-09T21:25:01.677Z",
   "sourceRepo": "Summer2027-Internships",
   "counts": {
-    "upstreamTotal": 17989,
-    "afterActive": 5089,
-    "afterDegree": 5082,
-    "afterCategory": 1538,
-    "afterCycle": 1203,
-    "verifiedOpen": 898,
-    "unverified": 281,
+    "upstreamTotal": 17985,
+    "afterActive": 5028,
+    "afterDegree": 5021,
+    "afterCategory": 1515,
+    "afterCycle": 1186,
+    "verifiedOpen": 885,
+    "unverified": 277,
     "closedRemoved": 24,
-    "emitted": 1179,
-    "withSkills": 872
+    "emitted": 1162,
+    "withSkills": 851
   },
   "tiers": {
     "T1": 313,
-    "T2": 377,
-    "T3": 513
+    "T2": 364,
+    "T3": 509
   },
   "verification": {
-    "attempted": 378,
+    "attempted": 1186,
     "byAdapter": {
-      "cache": {
-        "open": 825,
-        "closed": 0,
-        "unknown": 0
-      },
       "greenhouse": {
-        "open": 2,
-        "closed": 0,
+        "open": 150,
+        "closed": 1,
         "unknown": 4
       },
       "ashby": {
-        "open": 2,
+        "open": 101,
+        "closed": 3,
+        "unknown": 0
+      },
+      "lever": {
+        "open": 42,
         "closed": 1,
         "unknown": 0
       },
-      "generic": {
-        "open": 13,
-        "closed": 23,
-        "unknown": 30
+      "smartrecruiters": {
+        "open": 11,
+        "closed": 0,
+        "unknown": 0
       },
       "workday": {
-        "open": 56,
+        "open": 129,
         "closed": 0,
-        "unknown": 247
+        "unknown": 235
+      },
+      "generic": {
+        "open": 452,
+        "closed": 25,
+        "unknown": 32
       }
     },
-    "durationMs": 92730,
-    "skippedFresh": 825
+    "durationMs": 173773,
+    "skippedFresh": 0
   },
   "diff": {
     "newIds": [
-      "13f0dbeb-5789-49c5-b1ff-165ca521215e",
-      "cd1635db-f68a-41ed-bd09-35ef6a9800e9",
-      "afccc07a-6f90-441a-8286-988723e746f9",
-      "ecc216ce-6c5a-415a-b6cf-b760c7ec567c",
-      "89b883c0-d9ea-4bbc-88ff-bbf37d853bcd",
-      "e46b796d-3a5e-43ec-be4c-45c497099aa1",
-      "88e64909-beb5-453a-9302-f6fdac50ae46",
-      "03cdd392-654a-4971-938f-f6e941666ffe",
-      "f2e98b68-85cf-4664-90e1-eb817709a8bb",
-      "c9181434-58eb-489a-9fee-34a0f8c77adf",
-      "768f0e36-9dfd-4716-acc6-109b6f912e7a",
-      "12a54956-859d-4bea-8fb7-a522ef56e5c5",
-      "b1360590-f892-476f-a3f0-97ae2d7d7174",
-      "223375d8-4e9a-46e5-bef0-49aa3e5166ce",
-      "46ce5a56-bddd-4a8e-81ca-71850686a0f7",
-      "a244530a-4306-47c3-819c-b7e18872fe23",
-      "8e2ce667-3da1-43a7-830c-fde0332fdb2c",
-      "0858e5e0-a1c9-426b-b27f-8cbcd6a9e53d",
-      "280e9ae1-d77e-4c80-b2db-6c5e063e2e48",
-      "7e9e8b87-0fde-4f29-9cc6-fe864d7ce501",
-      "fdfdd0e9-5dd3-4fd0-bbdf-5d31d4438d18",
-      "918eeed3-726a-4b94-9ff7-6bf65eae0840",
-      "010e6455-86be-4519-b8c5-1333cb629853",
-      "5b886f7c-08b3-4429-93f8-9cb0480fe658",
-      "1f4532b7-e752-421a-b3d7-e6730be2f4c4",
-      "6fa6e980-b34d-494b-8bcb-f5e1a79e30ea",
-      "2949444c-eaf0-4b96-acf7-3ebb615fe164",
-      "bf1020ec-85a3-4c88-bdd5-827de41e44ba",
-      "d14b5b14-0f14-471d-a7f2-84f89afe4ccd"
+      "9f19ba96-69dd-4e35-9d54-8c77550b5b39",
+      "9db3ebf6-29f4-4a67-be0d-5ec98aa98a72",
+      "28655a91-0db5-42b5-8be7-06e5f1b189cd",
+      "b3620f7a-f3b8-4a1e-aa91-b5c371abafe5",
+      "0202748c-c745-4e92-8873-dc9b1b466891",
+      "e4adab82-583a-4d06-b95c-2358c7a9de2f",
+      "357a8995-a39b-432c-8928-9a27d752fd0f",
+      "befc3174-f77c-4bbe-9238-16c9a201134b",
+      "7c373fdc-d1fa-4b6b-a1da-e05f92699bce"
     ],
     "closedIds": [
       "f06b088f-b45f-4daa-a9f2-f680f36623f0",
@@ -109,34 +94,42 @@
       "68caa801-ba48-4584-94dd-655e4aa29e97"
     ],
     "closedUpstreamIds": [
-      "92ad816a-317a-4357-bc60-cd776159d89c",
-      "69b6db54-d859-42cf-a7c4-4b4c481a2b2a",
-      "954f9373-fd46-49bf-abea-1414344ef13f",
-      "10d7abf4-c261-40b5-b8ed-9b5fca7435cd",
-      "353598e3-d47c-4b21-8c18-40e3c1be1064",
-      "ef9b6fb5-d879-4284-8f7a-e3bdc6e94b37",
-      "bb064a3e-3eb4-49ec-b895-81cb6394e69f",
-      "1aad775b-e368-402d-afc4-1c375d8015fe",
-      "df045001-6540-4f6a-989a-92d2042973dd",
-      "5ee601fa-dabe-4eb8-ba08-3425be03a8e7",
-      "6a04f366-4e42-4fe5-bb4f-c88ef2a7db83",
-      "a5c09908-c437-4b31-badf-24f0d4accd96",
-      "d405eb46-5d72-4d62-a75c-5eac2d7c18a7",
-      "55628d30-a337-40eb-9aa0-d4fe2dc1d4ff",
-      "f6a2b87f-8d79-42e5-b672-1818e34256c5",
-      "f6eaac34-845f-4574-96eb-d3728a2ad24e",
-      "1fd32548-9b70-43de-815b-740a8ac20359",
-      "5ac1d7a8-5581-4468-b12a-92c221dd3cd0",
-      "81f31a55-3c12-476c-bb99-e74e63986e74",
-      "13b103af-8b5c-4685-9b00-18ce29399f40"
+      "a244530a-4306-47c3-819c-b7e18872fe23",
+      "a6206b6e-60eb-4a46-b839-118d12bfeb6a",
+      "11dd9b32-ae9e-460c-958f-69deff33ee49",
+      "b0b20f60-9759-4032-a983-b4a1caba9f3f",
+      "f9cb0c16-8499-49f3-9846-6dc6e996a4fc",
+      "cd1367e5-3901-4191-a371-333c94139364",
+      "3acab1ad-8c1c-4e51-b8d6-95ea67db24c1",
+      "6d8b9ac1-5223-4135-bdb4-8a08d699aa00",
+      "c02c93a8-2661-4e40-b079-660d0a22447b",
+      "7c45a350-47ac-49d8-a0df-c58b8c558049",
+      "8048e503-59e2-4c77-8cc6-ed34bd08e038",
+      "90abe23b-5c06-4a3f-b8ab-95704bd9081c",
+      "88bb59b2-1528-4252-8a91-41ba7a7f3018",
+      "ad11f524-0929-491f-9aaa-55d13ed77160",
+      "3a161bb0-8dda-47d6-bb3a-7db211a89d97",
+      "b2378902-0565-466e-8c16-f3e53b4f62e3",
+      "f4efdf50-f493-45be-a118-8178438f8958",
+      "ff23e228-0c00-44d9-a66e-604e243b1bad",
+      "f9653292-a302-4c21-8fc5-a787755024dd",
+      "8cd2e960-a8c8-4158-a3df-5beb0da1dbf3",
+      "0f05f901-79ef-44c8-8b4a-32d22a87c73c",
+      "b8ebd7b8-bd94-4af7-8d80-9bdd6cfa8c52",
+      "21c18eb8-3afc-47cf-8cb6-7ee1838386b5",
+      "dabc8ae4-5aec-4b6c-9ccd-12444c1f39c6",
+      "e37213e4-b577-4fe8-8489-091b1ea2837b",
+      "d6c24595-0dd3-449f-b0ae-d13e256fc740",
+      "536606c4-92da-492e-9413-10a39c4c011b",
+      "efa5d293-2ac9-4834-ab66-383fe4779246"
     ],
     "pastTermIds": [],
     "otherRemovedIds": []
   },
   "byLevel": {
-    "undergrad": 1101,
-    "masters": 417,
-    "phd": 103
+    "undergrad": 1086,
+    "masters": 410,
+    "phd": 102
   },
   "cycleTerms": [
     "Fall 2027",
