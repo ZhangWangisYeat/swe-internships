@@ -1,68 +1,79 @@
 {
-  "generatedAt": "2026-12-21T10:55:45.852Z",
+  "generatedAt": "2026-12-21T21:11:16.419Z",
   "sourceRepo": "Summer2027-Internships",
   "counts": {
-    "upstreamTotal": 18259,
-    "afterActive": 5129,
-    "afterDegree": 5122,
-    "afterCategory": 1529,
-    "afterCycle": 1232,
-    "verifiedOpen": 842,
-    "unverified": 356,
+    "upstreamTotal": 18317,
+    "afterActive": 5135,
+    "afterDegree": 5128,
+    "afterCategory": 1518,
+    "afterCycle": 1231,
+    "verifiedOpen": 785,
+    "unverified": 412,
     "closedRemoved": 34,
-    "emitted": 1198,
-    "withSkills": 900
+    "emitted": 1197,
+    "withSkills": 894
   },
   "tiers": {
-    "T1": 298,
-    "T2": 383,
-    "T3": 551
+    "T1": 293,
+    "T2": 384,
+    "T3": 554
   },
   "verification": {
-    "attempted": 1137,
+    "attempted": 495,
     "byAdapter": {
       "cache": {
-        "open": 95,
+        "open": 736,
         "closed": 0,
         "unknown": 0
       },
       "greenhouse": {
-        "open": 139,
+        "open": 0,
         "closed": 0,
         "unknown": 3
       },
       "ashby": {
-        "open": 98,
+        "open": 1,
         "closed": 1,
         "unknown": 0
       },
+      "generic": {
+        "open": 9,
+        "closed": 33,
+        "unknown": 134
+      },
       "lever": {
-        "open": 44,
+        "open": 1,
         "closed": 0,
         "unknown": 0
       },
       "smartrecruiters": {
-        "open": 12,
+        "open": 1,
         "closed": 0,
         "unknown": 0
       },
       "workday": {
-        "open": 73,
+        "open": 37,
         "closed": 0,
-        "unknown": 219
-      },
-      "generic": {
-        "open": 381,
-        "closed": 33,
-        "unknown": 134
+        "unknown": 275
       }
     },
-    "durationMs": 420384,
-    "skippedFresh": 95
+    "durationMs": 361630,
+    "skippedFresh": 736
   },
   "diff": {
     "newIds": [
-      "5c436905-eef2-422f-b464-40076e102e17"
+      "a925781c-dc29-4ffc-8233-480e75567885",
+      "aec81702-3c69-42aa-8d18-d847c755ec19",
+      "39278745-825f-480d-8109-b3a56fef7157",
+      "22288233-d68f-4758-a8b0-7627bee39760",
+      "fca66236-18d8-4d6c-bc7b-2ae5cc1b6e50",
+      "f4567877-4701-4e50-8d76-012ac49d7942",
+      "5cf23bbd-e524-47d1-bd16-396ff59b743d",
+      "912f8dfd-8fee-4a12-8ff3-cae7718ecec5",
+      "308e63b6-4816-44e6-888d-d9ce68fabdef",
+      "401b8778-b65a-4b91-a0dd-a26190244dad",
+      "45de1337-764e-4872-a702-770dfe1e4a04",
+      "f060c63e-ef9c-48b0-8255-783d27279ad9"
     ],
     "closedIds": [
       "f06b088f-b45f-4daa-a9f2-f680f36623f0",
@@ -101,22 +112,31 @@
       "39c06295-d245-4e76-903f-720467172103"
     ],
     "closedUpstreamIds": [
-      "b58e9869-58c1-41a3-9bb0-d192835a5a06",
-      "2bd67d45-bd9b-41eb-b554-ba1f192e4e4a",
-      "a48677cd-fbfb-468a-9d71-5f2db7309c9e",
-      "76fb01b5-3efd-46dc-9a74-2111ad2b30b1",
-      "907ac2b0-1ba3-4cc3-bce0-e61334c9d123",
-      "93fee1f3-52c2-4e39-b47d-88c9185693aa",
-      "d6c24595-0dd3-449f-b0ae-d13e256fc740",
-      "1db1012e-71c6-49b5-9a0e-3399dce55cea"
+      "ccdddf21-e63b-47b2-9b27-10fffabb6a4d",
+      "d06ed8ee-1dcb-4cf2-bdce-6525454cddc4",
+      "7ecdd27f-f4ab-42d2-b91b-2536a6667f3d",
+      "cd4aa004-b8d9-4360-b2ab-fc2f4aef187c",
+      "70becc30-f817-4f97-8c29-6199657a38bf",
+      "fdfdd0e9-5dd3-4fd0-bbdf-5d31d4438d18",
+      "e46b796d-3a5e-43ec-be4c-45c497099aa1",
+      "c1f7b36b-b147-403c-8dd8-ca6a1c1c8bce",
+      "77f0d4c4-57a5-49b8-81ed-085e150c6551",
+      "e49d4361-9c64-459c-9354-25f5a40bc307",
+      "e2a5cc10-9c89-4d98-a6f5-862cad47dd47",
+      "3acab1ad-8c1c-4e51-b8d6-95ea67db24c1",
+      "a5702f5f-906d-4b1f-8b18-e4034368a2cb",
+      "bb8f20e6-5a47-4e46-96b8-2a5c1e09d831",
+      "5b597914-e71c-489d-b3ad-77a3e48f7c58",
+      "94db09b4-4148-4208-acfd-2dcfef6b4a27",
+      "dd9872ea-6a55-4724-9b58-908b225567fd"
     ],
     "pastTermIds": [],
     "otherRemovedIds": []
   },
   "byLevel": {
-    "undergrad": 1124,
-    "masters": 443,
-    "phd": 109
+    "undergrad": 1121,
+    "masters": 446,
+    "phd": 110
   },
   "cycleTerms": [
     "Fall 2027",
