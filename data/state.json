@@ -316,8 +316,8 @@
     },
     "f06b088f-b45f-4daa-a9f2-f680f36623f0": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
-      "strikes": 129,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 130,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed",
       "skills": [
         "JavaScript"
@@ -953,7 +953,7 @@
     "87235779-9531-4bf2-b265-6cc448aa0f35": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "17b55e16-4b9d-4870-ba60-51a53eaf71c5": {
@@ -2002,8 +2002,8 @@
     },
     "f1a4558f-cc89-48e1-8df1-49420374b44d": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
-      "strikes": 21,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 22,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed",
       "skills": [],
       "softSkills": [
@@ -2035,8 +2035,8 @@
     },
     "06c11bb5-43c4-40be-8e95-f79d8f4b6ee6": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
-      "strikes": 23,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 24,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed",
       "skills": [
         "C++",
@@ -2058,8 +2058,8 @@
     },
     "2e35f7c5-6439-4055-8645-1f6e1035fcd6": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
-      "strikes": 23,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 24,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed",
       "skills": [
         "Bash",
@@ -2081,8 +2081,8 @@
     },
     "c03b7a2c-d1b6-4e44-bfc8-e638eeb45dac": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
-      "strikes": 23,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 24,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed",
       "skills": [
         "Algorithms",
@@ -2140,8 +2140,8 @@
     },
     "1f8cd2ed-d3dd-41e6-b73e-dd4305de1590": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
-      "strikes": 23,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 24,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed",
       "skills": [
         "Algorithms",
@@ -2179,8 +2179,8 @@
     },
     "8f05dd2f-befa-4ddd-8488-134b03cc716d": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
-      "strikes": 23,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 24,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed",
       "skills": [
         "C",
@@ -2202,8 +2202,8 @@
     },
     "91782cd8-b605-4363-a260-dc99dd6c6413": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
-      "strikes": 23,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 24,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed",
       "skills": [
         "JavaScript",
@@ -2261,8 +2261,8 @@
     },
     "21843187-b30d-4873-8247-27a9a3d7b05d": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
-      "strikes": 23,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 24,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed",
       "skills": [
         "C++",
@@ -2559,8 +2559,8 @@
     "86e907c2-6aef-4071-ae6c-20a9c6b7306c": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "skills": [
         "C#",
@@ -2642,8 +2642,8 @@
     },
     "04eb8758-e0be-4ae4-aca7-40e1626d3e24": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
-      "strikes": 23,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 24,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed",
       "skills": [
         "C",
@@ -2704,8 +2704,8 @@
     },
     "1b288e59-0885-4ce7-bd60-b7cdda93c8bc": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
-      "strikes": 23,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 24,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed",
       "skills": [
         "Java",
@@ -3516,7 +3516,7 @@
     "73c1ef4b-88b7-4b1c-b439-231e8bb950fd": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "Spring"
@@ -3583,7 +3583,7 @@
     "6538dcdb-7ff2-4214-ba47-f53b40274027": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-08-18T00:00:00.000Z",
       "skills": [
@@ -3755,7 +3755,7 @@
     "b3254ba9-4ac8-4f93-8a5a-67c31517f742": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-26T00:00:00.000Z",
       "skills": [
@@ -3779,7 +3779,7 @@
     "46378d7c-8f2b-4684-9119-6454bb14df9b": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-26T00:00:00.000Z",
       "skills": [
@@ -4388,7 +4388,7 @@
     "5370153e-8623-4e1d-b4f6-986a7ab410a1": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-08-18T00:00:00.000Z",
       "skills": [
@@ -4430,7 +4430,7 @@
     "be628885-fde3-4b73-bb0a-58e11856e97b": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "skills": [
@@ -5784,7 +5784,7 @@
     "89458fa4-671a-4f16-80d0-b17bfb3af74d": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-08-26T00:00:00.000Z",
       "skills": [
@@ -5916,7 +5916,7 @@
     "c5bd1b3f-c4a1-4606-b687-e4afcc112363": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "615b2214-ffde-44ff-b1af-d08cea6fe865": {
@@ -5928,7 +5928,7 @@
     "aac19326-02f3-415a-991f-d6a81d6a7ef9": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "81f31a55-3c12-476c-bb99-e74e63986e74": {
@@ -6145,8 +6145,8 @@
     },
     "1795d6df-fcca-45dc-836d-41a82dc36894": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
-      "strikes": 268,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 269,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed"
     },
     "88ee222e-f092-4c2a-ad37-b63eb0445010": {
@@ -6699,8 +6699,8 @@
     "fa15def7-0f05-40dd-be86-fa6ef407a9ef": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-12-03T00:00:00.000Z",
       "skills": [
         "C#",
@@ -6927,8 +6927,8 @@
     "5b170a7d-3303-481f-8fa2-580c9e7274b4": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-10-12T00:00:00.000Z",
       "skills": [
         "C#",
@@ -7108,7 +7108,7 @@
     "58e64075-6609-418d-a437-22d5c25dd225": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open",
       "skills": [],
       "softSkills": [
@@ -7118,8 +7118,8 @@
     },
     "59b37959-7280-4f60-aad9-0c9a3265acc7": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
-      "strikes": 266,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 267,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed"
     },
     "aad0cae7-225e-41d2-b416-7d42885da521": {
@@ -7388,8 +7388,8 @@
     "097e5358-9e45-41e0-86bc-5289976e1828": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "skills": [
         "C++",
@@ -7428,8 +7428,8 @@
     "b8511dba-1f6c-40d2-b3b7-e50e87163026": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-12-07T00:00:00.000Z",
       "skills": [
         "C++",
@@ -7540,8 +7540,8 @@
     "5af13882-4022-4a51-8828-29a2ff89a39c": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-10-26T00:00:00.000Z",
       "skills": [
         "C++",
@@ -7616,7 +7616,7 @@
     "e7948754-b13b-4505-93ff-72bf517be9f3": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "Machine Learning"
@@ -7627,7 +7627,7 @@
     "3f0954b3-4e14-4815-bc41-777fce0a87f4": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "Machine Learning"
@@ -7848,7 +7848,7 @@
     "111932e9-ef61-4e10-af00-fdf06cb493c7": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "7ae95eff-55e0-4665-83d8-efac629ebe48": {
@@ -8067,7 +8067,7 @@
     "af65cbd5-11f8-4a7d-a45a-939597dd3471": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "3da73fff-cf02-46b3-b53a-85633a4986ec": {
@@ -8187,7 +8187,7 @@
     "d9dfbdc8-c094-4676-99ce-4f1cb9346b62": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "TypeScript",
@@ -8228,7 +8228,7 @@
     "d137be2c-8b95-45e3-8643-b051bb55469f": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "TypeScript",
@@ -9061,7 +9061,7 @@
     "a9900edf-029b-4f1e-98cb-a9a1c96f11b3": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-09-18T00:00:00.000Z",
       "skills": [
@@ -9659,7 +9659,7 @@
     "355a0760-208b-425c-9769-6bd234775cfa": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-09-30T00:00:00.000Z",
       "skills": [
@@ -9711,7 +9711,7 @@
     "bafe3732-d178-4e2d-bf6c-1ddf689474fe": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-09-01T00:00:00.000Z",
       "skills": [
@@ -10640,7 +10640,7 @@
     "26b899cd-fb20-45b5-b6b5-8dd3ad3e54c8": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-09-07T00:00:00.000Z",
       "skills": [
@@ -10700,7 +10700,7 @@
     "cd25d440-052a-4851-9715-cd9f0d4cc849": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "skills": [
@@ -10816,7 +10816,7 @@
     "e6d169c5-4031-467b-a077-10fc12f8df10": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "Java",
@@ -11191,7 +11191,7 @@
     "107f6694-f8a2-45ff-bb58-e77552dc317c": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-02T00:00:00.000Z",
       "skills": [
@@ -11647,7 +11647,7 @@
     "ecfcd54c-d907-4dac-8649-56d9a8f24394": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-09-09T00:00:00.000Z",
       "skills": [
@@ -11662,7 +11662,7 @@
     "30f6a8d2-2959-422e-977f-26acdf02c387": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-09-09T00:00:00.000Z",
       "skills": [
@@ -11706,7 +11706,7 @@
     "ef63f2cb-2deb-4e58-928e-18652d0733b3": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [],
       "softSkills": [
@@ -11772,7 +11772,7 @@
     "054b254c-cc0b-47dd-a2c2-98cf50c0269f": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "36ded0a7-bb49-4395-ad3a-32a1fa86b8b2": {
@@ -11946,7 +11946,7 @@
     "2892cb3f-9aea-4076-b536-63a821a5fecd": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "skills": [
@@ -13040,8 +13040,8 @@
     },
     "6f0ac1d2-020c-4403-bbe7-85b5e31d912d": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
-      "strikes": 17,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 18,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed",
       "skills": [],
       "softSkills": [
@@ -13588,7 +13588,7 @@
     "1cc5a15c-471f-4ae7-8c32-bbed52f939f6": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open",
       "skills": [
         "C++",
@@ -13629,8 +13629,8 @@
     "e772b664-062b-4315-9007-69460c23019c": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "skills": [
         "CSS",
@@ -14465,7 +14465,7 @@
     "8bab5dd2-9265-4515-b6ba-b4ca2af51a80": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-09-14T00:00:00.000Z",
       "skills": [
@@ -14505,7 +14505,7 @@
     "3b8a1e9c-95f0-48a6-9240-24d3f59f6835": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-09-15T00:00:00.000Z",
       "skills": [
@@ -14607,7 +14607,7 @@
     "5d113196-e5fd-48bb-9ca5-3ffccfb4683d": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "232751f3-952f-47d4-922c-fd11763f1d6a": {
@@ -14709,7 +14709,7 @@
     "81f7768f-10a0-4ecd-bed1-3e66d96f5cdb": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "Python",
@@ -15039,7 +15039,7 @@
     "a05d7a49-eb81-476c-8100-ee50da876874": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "Java",
@@ -15142,14 +15142,14 @@
     "24ee0ceb-0e78-42b5-9fd4-47bbbf594757": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-09-16T00:00:00.000Z"
     },
     "3a88588d-781e-4310-871c-3d14276eb6dd": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-21T00:00:00.000Z",
       "skills": [
@@ -15339,7 +15339,7 @@
     "674b6824-6b78-406d-80dc-1f26ba47bbd1": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-26T00:00:00.000Z",
       "skills": [
@@ -15444,7 +15444,7 @@
     "f1ef6d6c-618e-4935-8928-f02675833955": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-09-16T00:00:00.000Z",
       "skills": [
@@ -15497,7 +15497,7 @@
     "21da8578-625e-4937-b949-fcc1669b7dee": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-09-17T00:00:00.000Z",
       "skills": [
@@ -16112,7 +16112,7 @@
     "bf48dd2b-e7b1-4338-a911-cb29771f7cce": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "Java",
@@ -16710,7 +16710,7 @@
     "510dff44-a111-4a88-8662-b07d88568e6a": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-06T00:00:00.000Z",
       "skills": [
@@ -16945,7 +16945,7 @@
     "837d3ab9-da77-4d10-9ae6-5fa9bc3f5a5d": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-09-23T00:00:00.000Z",
       "skills": [
@@ -17239,7 +17239,7 @@
     "e031f965-19f0-4d28-88d1-410fbff55e45": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "Spring"
@@ -17259,7 +17259,7 @@
     "a1e3987b-628f-4fd3-9b89-8bb755a6bd26": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "Spring"
@@ -17279,7 +17279,7 @@
     "74cf1c10-8e9a-4066-a47c-024ca7ecbf4b": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "25230324-75c3-45fd-95c9-96e3284c06d4": {
@@ -17443,7 +17443,7 @@
     "6a018490-0c94-49df-9ad0-bfecd8fdad21": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "skills": [
@@ -18703,7 +18703,7 @@
     "ee8ed5ad-3be9-407e-8020-0d9a037d60be": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "JavaScript",
@@ -18960,7 +18960,7 @@
     "68e6a9de-b100-4023-b025-dddbc6addbeb": {
       "firstSeenAt": "2026-09-26T08:58:23.824Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-09-25T00:00:00.000Z",
       "skills": [
@@ -19719,7 +19719,7 @@
     "7e8834d8-2571-478a-aaeb-8bb9c3fbb656": {
       "firstSeenAt": "2026-09-27T10:49:46.456Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-09-04T00:00:00.000Z",
       "skills": [
@@ -19748,7 +19748,7 @@
     "0be76f75-bb28-4d12-b0f5-9d0455bc825b": {
       "firstSeenAt": "2026-09-27T10:49:46.456Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-09-04T00:00:00.000Z",
       "skills": [
@@ -20299,7 +20299,7 @@
     "57bebd99-f029-4628-b0dc-3532c4f03181": {
       "firstSeenAt": "2026-09-29T05:05:48.027Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-16T00:00:00.000Z",
       "skills": [
@@ -20358,8 +20358,8 @@
     "d27ce4c9-b5bf-4de0-a7f5-2e540532f643": {
       "firstSeenAt": "2026-09-29T22:25:28.536Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-10-28T00:00:00.000Z",
       "skills": [
         "Python",
@@ -21309,7 +21309,7 @@
     "f3437876-fa5c-490c-a81a-74af68437738": {
       "firstSeenAt": "2026-10-01T00:37:53.906Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "C#",
@@ -21346,8 +21346,8 @@
     "6eed7061-5a5f-4b68-98e6-bdfe0e5d31c2": {
       "firstSeenAt": "2026-10-01T00:37:53.906Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "skills": [
         "C",
@@ -21407,7 +21407,7 @@
     "bb3c5751-35bc-4618-83e8-1af1b888f533": {
       "firstSeenAt": "2026-10-01T10:18:20.429Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "Compilers",
@@ -21699,7 +21699,7 @@
     "b9e02195-e8aa-4296-8ba7-766a14912486": {
       "firstSeenAt": "2026-10-02T00:56:04.238Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "JavaScript",
@@ -21722,8 +21722,8 @@
     "8ec2033a-ce88-4b22-8928-f0bcfa00049a": {
       "firstSeenAt": "2026-10-02T00:56:04.238Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-10-01T00:00:00.000Z",
       "skills": [],
       "softSkills": [
@@ -22145,7 +22145,7 @@
     "422500a8-0786-49f2-b8bc-d16971d96cd8": {
       "firstSeenAt": "2026-10-02T00:56:04.238Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-16T00:00:00.000Z",
       "skills": [
@@ -22333,8 +22333,8 @@
     "665e2669-0a2a-4e07-9859-73f9f3e9b83d": {
       "firstSeenAt": "2026-10-02T17:55:35.275Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-10-02T00:00:00.000Z",
       "skills": [
         "Java",
@@ -22529,8 +22529,8 @@
     "fb114fa5-9998-4bf6-a24b-a36888f142a8": {
       "firstSeenAt": "2026-10-03T05:29:17.980Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-10-02T00:00:00.000Z",
       "skills": [
         "Java",
@@ -22549,7 +22549,7 @@
     "956eedbe-799d-459b-8556-9184a7f7f706": {
       "firstSeenAt": "2026-10-03T05:29:17.980Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "6e2de8e6-b0dd-45d3-915d-9fc952cc4a7f": {
@@ -22599,8 +22599,8 @@
     "93b4a798-697c-42d2-a104-cda1bb152b83": {
       "firstSeenAt": "2026-10-03T05:29:17.980Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-12-13T00:00:00.000Z",
       "skills": [
         "C++",
@@ -22710,7 +22710,7 @@
     "820f340e-8485-4c82-88a9-64ba5b31a76d": {
       "firstSeenAt": "2026-10-03T05:29:17.980Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-02T00:00:00.000Z",
       "skills": [
@@ -22726,8 +22726,8 @@
     "7221b5ee-e8cc-4524-8eaa-271123e68f19": {
       "firstSeenAt": "2026-10-03T05:29:17.980Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-10-02T00:00:00.000Z",
       "skills": [
         "Agile"
@@ -23102,7 +23102,7 @@
     "491dd902-9029-44d6-92ed-cdf1428b0f23": {
       "firstSeenAt": "2026-10-05T05:55:48.374Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-05T00:00:00.000Z",
       "skills": [],
@@ -23116,7 +23116,7 @@
     "29a143c0-c9f0-47c9-a9d7-fbce82ca89c9": {
       "firstSeenAt": "2026-10-05T05:55:48.374Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-12T00:00:00.000Z",
       "skills": [
@@ -23623,7 +23623,7 @@
     "60ab7a67-de85-40c1-889d-104e6d6019cd": {
       "firstSeenAt": "2026-10-06T06:33:48.364Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "C++",
@@ -23653,7 +23653,7 @@
     "a0d1ae40-cc95-41c1-b7b0-1b9c30b2ce8a": {
       "firstSeenAt": "2026-10-06T06:33:48.364Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "JavaScript",
@@ -23674,7 +23674,7 @@
     "aa739d1b-e0d2-4ce1-bb8a-be88fe2687f1": {
       "firstSeenAt": "2026-10-06T06:33:48.364Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "725c24d1-eff4-4761-8075-200afd2345f7": {
@@ -24370,7 +24370,7 @@
     "32a927aa-3bb5-4165-a071-577c818b9b67": {
       "firstSeenAt": "2026-10-06T16:02:45.351Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-05T00:00:00.000Z",
       "skills": [
@@ -24866,7 +24866,7 @@
     "f8e5913f-abf8-4eed-838d-d784c5b7907b": {
       "firstSeenAt": "2026-10-07T06:12:14.790Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "skills": [
@@ -24971,7 +24971,7 @@
     "fc5e6607-4ac0-4e9c-9d0d-429cb1076eee": {
       "firstSeenAt": "2026-10-07T06:12:14.790Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "skills": [
@@ -25129,7 +25129,7 @@
     "6511499a-c146-43e7-82d8-17e2afce0bdc": {
       "firstSeenAt": "2026-10-07T06:12:14.790Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "d4dd7283-a6c1-4f08-a631-ba840bf2b7ef": {
@@ -25321,7 +25321,7 @@
     "23548c7d-01ff-437f-ae9c-07e51f4c86b4": {
       "firstSeenAt": "2026-10-07T20:40:50.007Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-07T00:00:00.000Z",
       "skills": [
@@ -25570,8 +25570,8 @@
     },
     "a8655c72-8299-4087-b0ad-d93807cef979": {
       "firstSeenAt": "2026-10-08T01:05:46.410Z",
-      "strikes": 226,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 227,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed"
     },
     "ed7ea0ce-4fb7-47ab-b4d5-bb2a0657868a": {
@@ -25718,7 +25718,7 @@
     "9d58c016-deec-47ad-adab-db768f2e513e": {
       "firstSeenAt": "2026-10-08T01:05:46.410Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-07T00:00:00.000Z",
       "skills": [
@@ -25772,8 +25772,8 @@
     "aabefc1e-0371-47db-9e90-a6428f01409b": {
       "firstSeenAt": "2026-10-08T01:05:46.410Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-11-16T00:00:00.000Z",
       "skills": [
         "C++",
@@ -25931,8 +25931,8 @@
     "64ffe791-24fc-4b7a-b06b-90a8bc63b978": {
       "firstSeenAt": "2026-10-08T18:55:17.284Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-10-23T00:00:00.000Z",
       "skills": [
         "JavaScript",
@@ -26156,7 +26156,7 @@
     "4180f83c-a0bf-453e-9126-b0452bc12b58": {
       "firstSeenAt": "2026-10-09T01:17:09.306Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-20T00:00:00.000Z",
       "skills": [
@@ -26191,7 +26191,7 @@
     "5c53841c-7751-499e-a270-dec2580e62e6": {
       "firstSeenAt": "2026-10-09T01:17:09.306Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "C#",
@@ -26363,7 +26363,7 @@
     "69984bf9-c983-408b-befc-bcf50f6c79d5": {
       "firstSeenAt": "2026-10-09T01:17:09.306Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "5816604a-fdad-469c-b01d-7ee4621ca78e": {
@@ -26425,8 +26425,8 @@
     "48a2a7ae-ec5a-4743-a183-da80a429505a": {
       "firstSeenAt": "2026-10-09T10:44:44.132Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-10-23T00:00:00.000Z",
       "skills": [
         "Bash",
@@ -26447,8 +26447,8 @@
     "7f8ded4e-5bcc-463e-baf8-7a13f3369116": {
       "firstSeenAt": "2026-10-09T10:44:44.132Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-10-23T00:00:00.000Z",
       "skills": [
         "Linux",
@@ -26466,7 +26466,7 @@
     "e8314098-af0f-4c4a-988b-ea69c0698a13": {
       "firstSeenAt": "2026-10-09T10:44:44.132Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open",
       "publishedAt": "2026-10-23T00:00:00.000Z",
       "skills": [
@@ -26487,8 +26487,8 @@
     "d264e688-c953-468e-a492-487e9683cb63": {
       "firstSeenAt": "2026-10-09T10:44:44.132Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-10-23T00:00:00.000Z",
       "skills": [
         "Linux",
@@ -26599,7 +26599,7 @@
     "64994a10-7a52-4808-b7b9-40c15e254d93": {
       "firstSeenAt": "2026-10-09T18:26:03.403Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "skills": [
@@ -26639,14 +26639,14 @@
     },
     "7a6ba84c-203d-4684-8881-2c55fb2cbb44": {
       "firstSeenAt": "2026-10-10T01:01:22.837Z",
-      "strikes": 7,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 8,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed"
     },
     "5e3bceb0-394a-4cab-9786-e72b2aafd2c5": {
       "firstSeenAt": "2026-10-10T01:01:22.837Z",
-      "strikes": 7,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 8,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed"
     },
     "b17cd560-c6e3-41da-9178-9503bee4c38f": {
@@ -26682,7 +26682,7 @@
     "4dacd1f1-1a63-461f-9329-95162f1c14bd": {
       "firstSeenAt": "2026-10-10T01:01:22.837Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "65d5f968-db70-4ced-968a-605604c841f5": {
@@ -26862,7 +26862,7 @@
     "8becf5e4-874b-49a7-bc91-15d24c4e5d6f": {
       "firstSeenAt": "2026-10-10T01:01:22.837Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-09T00:00:00.000Z",
       "skills": [
@@ -26980,7 +26980,7 @@
     "94a30c63-9e16-4706-b9bb-9713c9b0afd0": {
       "firstSeenAt": "2026-10-10T09:59:52.727Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-06T00:00:00.000Z",
       "skills": [
@@ -27051,8 +27051,8 @@
     },
     "2119e688-2d27-422f-998b-c9ebd97413f3": {
       "firstSeenAt": "2026-10-10T09:59:52.727Z",
-      "strikes": 7,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 8,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed"
     },
     "2ab54297-543e-4470-b71e-2e95b53cd687": {
@@ -27272,7 +27272,7 @@
     "3c4fd433-d0f1-4616-9949-70e4b7c5c452": {
       "firstSeenAt": "2026-10-13T02:38:16.838Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "4dc69fa1-8510-4bd9-b77b-9a4d8f07f1f3": {
@@ -27522,7 +27522,7 @@
     "00f9cd20-5142-49ea-b386-7be84106d15f": {
       "firstSeenAt": "2026-10-13T02:38:16.838Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-12T00:00:00.000Z",
       "skills": [],
@@ -27597,7 +27597,7 @@
     "62b7f5e9-28d4-49af-9472-5ff6473b22b3": {
       "firstSeenAt": "2026-10-13T02:38:16.838Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-12T00:00:00.000Z",
       "skills": [
@@ -27613,7 +27613,7 @@
     "9b2b1358-6a3c-48e5-afa1-219bc271af07": {
       "firstSeenAt": "2026-10-13T02:38:16.838Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "skills": [
@@ -27657,7 +27657,7 @@
     "6b312831-205c-40b2-bb44-e02ee5c53de8": {
       "firstSeenAt": "2026-10-13T02:38:16.838Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "skills": [
@@ -27681,7 +27681,7 @@
     "12d9afc7-b167-4592-b10d-36bd9702bb6d": {
       "firstSeenAt": "2026-10-13T02:38:16.838Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open",
       "publishedAt": "2026-10-22T00:00:00.000Z",
       "skills": [
@@ -27858,8 +27858,8 @@
     "c8f85910-6335-4456-abbb-1d0ae23c98bb": {
       "firstSeenAt": "2026-10-13T02:38:16.838Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-10-22T00:00:00.000Z",
       "skills": [
         "Python",
@@ -27879,8 +27879,8 @@
     "50be2257-187c-46a4-aedc-d35d1f37a185": {
       "firstSeenAt": "2026-10-13T02:38:16.838Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-10-12T00:00:00.000Z",
       "skills": [
         "JavaScript",
@@ -28212,7 +28212,7 @@
     "27a95130-d285-4542-8d8e-e60cabf4b119": {
       "firstSeenAt": "2026-10-14T00:23:31.348Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-13T00:00:00.000Z",
       "skills": [
@@ -28334,8 +28334,8 @@
     },
     "fa621e40-4b60-4912-8246-670d0d5554a6": {
       "firstSeenAt": "2026-10-14T00:23:31.348Z",
-      "strikes": 26,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 27,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed",
       "skills": [
         "CSS",
@@ -28432,8 +28432,8 @@
     "41449f01-bdeb-458c-9422-d62de8a1f245": {
       "firstSeenAt": "2026-10-14T00:23:31.348Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "skills": [
         "Linear Algebra",
@@ -28521,8 +28521,8 @@
     "39fa3b6e-c238-4958-a741-72035b1798f4": {
       "firstSeenAt": "2026-10-14T00:23:31.348Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-10-13T00:00:00.000Z",
       "skills": [
         "C#",
@@ -28875,7 +28875,7 @@
     "15673192-0e1c-44c5-a89a-23d9577cba4b": {
       "firstSeenAt": "2026-10-14T23:58:54.675Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-14T00:00:00.000Z",
       "skills": [
@@ -29028,7 +29028,7 @@
     "c2cb4e52-0a06-45a3-beff-da2436315c4d": {
       "firstSeenAt": "2026-10-14T23:58:54.675Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-20T00:00:00.000Z",
       "skills": [
@@ -29303,7 +29303,7 @@
     "5083f980-f378-47f2-9737-61eb9fbeeac0": {
       "firstSeenAt": "2026-10-15T11:45:01.274Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-14T00:00:00.000Z",
       "skills": [
@@ -29951,7 +29951,7 @@
     "33481bc4-8637-4823-a224-81cbfae0e6ee": {
       "firstSeenAt": "2026-10-16T16:48:13.970Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-23T00:00:00.000Z",
       "skills": [
@@ -30510,7 +30510,7 @@
     "f7ddc24e-9ad6-4585-adc7-36f377e3194b": {
       "firstSeenAt": "2026-10-18T04:47:35.368Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-23T00:00:00.000Z",
       "skills": [
@@ -30527,7 +30527,7 @@
     "61ce3c2a-84a7-4b1b-bed7-6ea767a7fa00": {
       "firstSeenAt": "2026-10-18T04:47:35.368Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-18T00:00:00.000Z",
       "skills": [],
@@ -30558,7 +30558,7 @@
     "09d295fd-d8bf-43be-b771-d4daf5e511fe": {
       "firstSeenAt": "2026-10-18T04:47:35.368Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-18T00:00:00.000Z",
       "skills": [
@@ -30674,7 +30674,7 @@
     "d0a36b27-0b6f-4956-9ecb-4952e191ed55": {
       "firstSeenAt": "2026-10-19T20:38:31.807Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-16T00:00:00.000Z",
       "skills": [
@@ -30732,7 +30732,7 @@
     "b6e92704-1818-41ae-8f08-0a3c6d9399ca": {
       "firstSeenAt": "2026-10-19T20:38:31.807Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-19T00:00:00.000Z",
       "skills": [
@@ -30825,13 +30825,13 @@
     "5fba0cfa-5526-41d4-8d2d-b6095c930c1f": {
       "firstSeenAt": "2026-10-20T00:27:30.943Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "8386bf0d-0263-46b7-951c-fa102b1c70d9": {
       "firstSeenAt": "2026-10-20T00:27:30.943Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "c87cc8c3-da35-4f50-9ee0-cc9cac12c4b0": {
@@ -31608,8 +31608,8 @@
     "2b6eadb2-5806-404f-83ac-3987283615b1": {
       "firstSeenAt": "2026-10-20T23:58:37.115Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-10-20T00:00:00.000Z",
       "skills": [
         "JavaScript",
@@ -31881,7 +31881,7 @@
     "44c5476b-29a9-42cd-8bd8-4691ff83f588": {
       "firstSeenAt": "2026-10-20T23:58:37.115Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "5635b14b-45dd-4bb0-925f-0231622eb338": {
@@ -31987,7 +31987,7 @@
     "6e49745f-bd43-4f9c-86b7-ac3cd8172873": {
       "firstSeenAt": "2026-10-21T12:04:12.434Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-20T00:00:00.000Z",
       "skills": [
@@ -32030,7 +32030,7 @@
     "8b26c26a-93b7-4702-b463-83420efc11af": {
       "firstSeenAt": "2026-10-21T12:04:12.434Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "skills": [
@@ -32054,7 +32054,7 @@
     "870cc93e-557c-4662-95bf-2cf7b7e1fbb3": {
       "firstSeenAt": "2026-10-21T17:23:51.935Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-20T00:00:00.000Z",
       "skills": [
@@ -32589,8 +32589,8 @@
     "e719d8fb-c202-4b96-9086-53406bbab0f7": {
       "firstSeenAt": "2026-10-22T12:07:13.769Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-12-10T00:00:00.000Z",
       "skills": [
         "Git",
@@ -32643,7 +32643,7 @@
     "ba701556-a87f-4ed9-897d-c2d99fb1a04d": {
       "firstSeenAt": "2026-10-22T12:07:13.769Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-10T00:00:00.000Z",
       "skills": [
@@ -32666,7 +32666,7 @@
     "e41fbb04-5d3a-4afb-bf00-859f48e0a2aa": {
       "firstSeenAt": "2026-10-22T12:07:13.769Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "skills": [
@@ -32820,7 +32820,7 @@
     "1e7773d3-204e-4be0-84c6-7d80b5db80ff": {
       "firstSeenAt": "2026-10-23T05:04:22.838Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-22T00:00:00.000Z",
       "skills": [],
@@ -32876,7 +32876,7 @@
     "ccdb3dc3-8922-4bcb-b317-28364bbe1843": {
       "firstSeenAt": "2026-10-23T05:04:22.838Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-22T00:00:00.000Z",
       "skills": [
@@ -33084,7 +33084,7 @@
     "fb282c27-08b8-4404-bb54-4650d4cd56d7": {
       "firstSeenAt": "2026-10-23T05:04:22.838Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-22T00:00:00.000Z",
       "skills": [
@@ -33141,7 +33141,7 @@
     "4440f192-d74e-49a9-bc57-34eb313ea40c": {
       "firstSeenAt": "2026-10-23T05:04:22.838Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-22T00:00:00.000Z",
       "skills": [
@@ -33415,7 +33415,7 @@
     "986abdef-dc72-4aa6-a4da-fbbcadaadc49": {
       "firstSeenAt": "2026-10-23T05:04:22.838Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-22T00:00:00.000Z",
       "skills": [
@@ -33439,7 +33439,7 @@
     "4da3ddc6-8559-489a-b239-8d419ece6bad": {
       "firstSeenAt": "2026-10-23T05:04:22.838Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "skills": [
@@ -33881,7 +33881,7 @@
     "37c49cf0-32b3-401f-a00e-3f878679c268": {
       "firstSeenAt": "2026-10-23T17:18:16.832Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-09-24T00:00:00.000Z",
       "skills": [
@@ -33904,7 +33904,7 @@
     "31ee782b-3421-455d-9cc1-e5c1fc84b692": {
       "firstSeenAt": "2026-10-23T17:18:16.832Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-19T00:00:00.000Z",
       "skills": [
@@ -33972,8 +33972,8 @@
     "dc4fde37-ff4b-4326-ad59-9a80cfc0019f": {
       "firstSeenAt": "2026-10-23T21:31:55.703Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "skills": [
         "HTML",
@@ -34216,7 +34216,7 @@
     "dbf537c0-6832-44db-a0c1-b567faf0971d": {
       "firstSeenAt": "2026-10-24T04:49:00.510Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-19T00:00:00.000Z",
       "skills": [
@@ -34264,7 +34264,7 @@
     "8668b886-e169-4a45-ae60-da68a6f0eabd": {
       "firstSeenAt": "2026-10-24T04:49:00.510Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-19T00:00:00.000Z",
       "skills": [
@@ -34513,7 +34513,7 @@
     "40dd1519-1e93-4ce3-bc14-101198366afa": {
       "firstSeenAt": "2026-10-24T11:18:30.679Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-23T00:00:00.000Z",
       "skills": [
@@ -34553,7 +34553,7 @@
     "f8f71cc8-e182-498b-820d-39dc4e013c32": {
       "firstSeenAt": "2026-10-24T16:05:43.199Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-23T00:00:00.000Z",
       "skills": [
@@ -34722,7 +34722,7 @@
     "8005e595-614b-4b9a-9c29-cb113c52566a": {
       "firstSeenAt": "2026-10-26T20:37:41.720Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-14T00:00:00.000Z",
       "skills": [
@@ -35179,7 +35179,7 @@
     "799f65e2-6d08-4494-8cd4-9c90e93a80e7": {
       "firstSeenAt": "2026-10-27T00:36:28.508Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-26T00:00:00.000Z",
       "skills": [],
@@ -35502,7 +35502,7 @@
     "b3b5266a-b857-4999-8c6f-daa45fa2c9e6": {
       "firstSeenAt": "2026-10-27T00:36:28.508Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-26T00:00:00.000Z",
       "skills": [
@@ -36250,7 +36250,7 @@
     "1e8a3975-ed86-4ea2-ac8a-6cb86af700b5": {
       "firstSeenAt": "2026-10-28T05:56:47.720Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "26950fa2-b1ab-4035-b222-f7a747d72c6c": {
@@ -36430,7 +36430,7 @@
     "d1eb886b-0de3-4b44-a75f-e5b3c10bdb23": {
       "firstSeenAt": "2026-10-28T05:56:47.720Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-27T00:00:00.000Z",
       "skills": [
@@ -36482,7 +36482,7 @@
     "21845f2d-3358-4394-9609-8ea2d11ee1a0": {
       "firstSeenAt": "2026-10-28T05:56:47.720Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-27T00:00:00.000Z",
       "skills": [
@@ -36506,7 +36506,7 @@
     "50c14a6a-77e0-4a0b-b4e2-55437b8bc32b": {
       "firstSeenAt": "2026-10-28T05:56:47.720Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-07T00:00:00.000Z",
       "skills": [
@@ -37069,7 +37069,7 @@
     "5d11caab-2ae8-4dbf-9d64-b3e5984a4d30": {
       "firstSeenAt": "2026-10-28T20:23:49.677Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-28T00:00:00.000Z",
       "skills": [
@@ -37345,7 +37345,7 @@
     "83f5d3c1-fb10-4db0-8b46-3161ba2039e8": {
       "firstSeenAt": "2026-10-29T01:04:22.060Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-28T00:00:00.000Z",
       "skills": [
@@ -38285,7 +38285,7 @@
     "7a79986f-d936-441f-8d1a-33380dad3688": {
       "firstSeenAt": "2026-10-30T01:10:14.548Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "skills": [
@@ -38376,8 +38376,8 @@
     "4104d34a-1f77-48e8-bc0d-96899f61db22": {
       "firstSeenAt": "2026-10-30T01:10:14.548Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-10-29T00:00:00.000Z",
       "skills": [
         "Docker",
@@ -38574,7 +38574,7 @@
     "e01f6d33-bc5a-49f1-b93b-27f40c1eba9b": {
       "firstSeenAt": "2026-10-30T01:10:14.548Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "skills": [
@@ -38627,7 +38627,7 @@
     "93157a2c-d04f-4785-b701-eb8a4beb6fd7": {
       "firstSeenAt": "2026-10-30T01:10:14.548Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-29T00:00:00.000Z",
       "skills": [
@@ -38665,7 +38665,7 @@
     "e4e949a2-d0a8-497c-a7db-0da3ab81acb4": {
       "firstSeenAt": "2026-10-30T01:10:14.548Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-29T00:00:00.000Z",
       "skills": [
@@ -38687,7 +38687,7 @@
     "e6698a06-642e-483b-8dfb-1d1b5ec9299c": {
       "firstSeenAt": "2026-10-30T01:10:14.548Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "C++",
@@ -38731,7 +38731,7 @@
     "1af5a120-f948-4471-9d03-999e7bc1d600": {
       "firstSeenAt": "2026-10-30T01:10:14.548Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-07T00:00:00.000Z",
       "skills": [
@@ -39661,7 +39661,7 @@
     "6b57ac18-b109-4566-a7ef-80abeefd8757": {
       "firstSeenAt": "2026-10-31T12:50:31.300Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "441204e5-25a0-40ff-8086-03becbb260e6": {
@@ -39673,13 +39673,13 @@
     "15129436-ae9b-4bc6-8628-b77a5b2874fb": {
       "firstSeenAt": "2026-10-31T12:50:31.300Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "88eaf5f9-1259-44ff-ab84-75c4d2d6eb63": {
       "firstSeenAt": "2026-10-31T12:50:31.300Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [],
       "softSkills": [
@@ -39705,7 +39705,7 @@
     "86741bed-09a2-4ca8-b7f9-be2c6f5019d1": {
       "firstSeenAt": "2026-10-31T12:50:31.300Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [],
       "softSkills": [
@@ -39729,7 +39729,7 @@
     "edd669e1-e493-4446-99d3-e8e668188696": {
       "firstSeenAt": "2026-10-31T12:50:31.300Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [],
       "softSkills": [
@@ -39773,7 +39773,7 @@
     "2cbf62c3-9af9-40c5-bada-3f3cc7eeae8e": {
       "firstSeenAt": "2026-10-31T12:50:31.300Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [],
       "softSkills": [
@@ -39812,13 +39812,13 @@
     "cde86f58-8020-4b23-a2f5-f3b3b886a06d": {
       "firstSeenAt": "2026-10-31T12:50:31.300Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "d42fcbc7-e5de-4e30-bd8f-7a29b210a33e": {
       "firstSeenAt": "2026-10-31T12:50:31.300Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "6d5f9388-f733-4d97-b134-21cb92a0bce8": {
@@ -39830,13 +39830,13 @@
     "abdd970b-9c82-4b36-8726-8b1974f2ab7e": {
       "firstSeenAt": "2026-10-31T12:50:31.300Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "4c60792c-0069-4c3e-bed6-f6ab0bc5610c": {
       "firstSeenAt": "2026-10-31T12:50:31.300Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "6f8c758c-6226-484d-afe1-b9ad5f302b81": {
@@ -40473,7 +40473,7 @@
     "af890f74-8fde-4b67-8656-a12802746f53": {
       "firstSeenAt": "2026-11-03T02:57:59.836Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-16T00:00:00.000Z",
       "skills": [
@@ -40753,8 +40753,8 @@
     "a76e7223-bb98-4ed6-af28-3ae42d23856a": {
       "firstSeenAt": "2026-11-03T02:57:59.836Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "skills": [
         "C",
@@ -40918,7 +40918,7 @@
     "0b64074c-ffc5-470d-99d6-59384260efd5": {
       "firstSeenAt": "2026-11-04T01:29:55.464Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-03T00:00:00.000Z",
       "skills": [
@@ -41165,8 +41165,8 @@
     "8389b458-1a55-45d4-a63d-b9cfecb8824d": {
       "firstSeenAt": "2026-11-04T01:29:55.464Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-11-03T00:00:00.000Z",
       "skills": [
         "Jira",
@@ -41310,7 +41310,7 @@
     "9c2ba35d-73ce-49a8-8cee-29048f814c46": {
       "firstSeenAt": "2026-11-04T01:29:55.464Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-18T00:00:00.000Z",
       "skills": [
@@ -41331,8 +41331,8 @@
     "edcb0851-74cc-4eda-8752-622b149fc905": {
       "firstSeenAt": "2026-11-04T01:29:55.464Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "skills": [
         "Python",
@@ -41450,8 +41450,8 @@
     "7d4480fb-523b-4c24-90d8-5b242a7ec976": {
       "firstSeenAt": "2026-11-04T01:29:55.464Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-11-03T00:00:00.000Z",
       "skills": [
         "Jira",
@@ -41662,8 +41662,8 @@
     },
     "c9bb0b72-5857-4e2b-8a56-716d3c602ea7": {
       "firstSeenAt": "2026-11-04T11:13:57.548Z",
-      "strikes": 124,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 125,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed"
     },
     "cd0aaf62-2542-475a-9c3f-b1c5f03f0ad4": {
@@ -41891,7 +41891,7 @@
     "1aa6e8d4-d2f5-4576-aa40-3d90a8e9e209": {
       "firstSeenAt": "2026-11-05T11:13:24.276Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-05T00:00:00.000Z",
       "skills": [
@@ -42085,7 +42085,7 @@
     "33d8edbb-a279-4374-880a-d5be62144aee": {
       "firstSeenAt": "2026-11-05T11:13:24.276Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "JavaScript",
@@ -42129,7 +42129,7 @@
     "59cb6225-cdeb-44d2-b3c6-fa1ee98e4a67": {
       "firstSeenAt": "2026-11-05T11:13:24.276Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "REST APIs",
@@ -42197,7 +42197,7 @@
     "36ccbb5c-a602-4e91-9ae6-a3c46f881bfe": {
       "firstSeenAt": "2026-11-05T11:13:24.276Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "C#",
@@ -42238,7 +42238,7 @@
     "d5463abf-91c7-48aa-8938-693c89cd6007": {
       "firstSeenAt": "2026-11-05T11:13:24.276Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "8e60e7d2-f6a1-47dd-af82-10b2144922f8": {
@@ -42261,8 +42261,8 @@
     },
     "b1426836-12a4-4ad5-8a7f-bea74b0446eb": {
       "firstSeenAt": "2026-11-05T11:13:24.276Z",
-      "strikes": 17,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 18,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed",
       "skills": [],
       "softSkills": [
@@ -42290,8 +42290,8 @@
     },
     "8d5a68f3-3c90-4a0f-9579-ef3d5483e360": {
       "firstSeenAt": "2026-11-05T11:13:24.276Z",
-      "strikes": 17,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 18,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed",
       "skills": [],
       "softSkills": [
@@ -42308,13 +42308,13 @@
     "42737338-a397-4e20-a2b3-7d661e129c36": {
       "firstSeenAt": "2026-11-05T11:13:24.276Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "ceaaa076-4cfe-4d9d-9cb9-dd7de78038ce": {
       "firstSeenAt": "2026-11-05T11:13:24.276Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "c7c02b39-6c32-469d-892e-e21288988cce": {
@@ -42360,7 +42360,7 @@
     "ae0632e6-2003-4b35-bb2f-b2a244e39835": {
       "firstSeenAt": "2026-11-05T11:13:24.276Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "Java",
@@ -42443,7 +42443,7 @@
     "1b77fb8f-002c-4ce6-90c6-27cf0111a0e6": {
       "firstSeenAt": "2026-11-05T11:13:24.276Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "SQL",
@@ -42463,20 +42463,20 @@
     },
     "e1e69c69-604e-4e48-8b33-ed2a5f9f6e67": {
       "firstSeenAt": "2026-11-05T11:13:24.276Z",
-      "strikes": 7,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 8,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed"
     },
     "90fa71f1-73f8-49b2-8354-14e62ee84e64": {
       "firstSeenAt": "2026-11-05T11:13:24.276Z",
-      "strikes": 7,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 8,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed"
     },
     "3e259f32-7be5-402d-8da6-25f9525347e2": {
       "firstSeenAt": "2026-11-05T11:13:24.276Z",
-      "strikes": 7,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 8,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed"
     },
     "b2ae7df2-19b2-4b1f-b53d-3f87939f8ed2": {
@@ -42497,7 +42497,7 @@
     "14c97baf-adf1-48d0-9433-db5048717b7e": {
       "firstSeenAt": "2026-11-05T11:13:24.276Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "C++",
@@ -42538,7 +42538,7 @@
     "4d6a2eee-395d-4849-9e7a-eb3d1c61aec4": {
       "firstSeenAt": "2026-11-05T11:13:24.276Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "c0036d75-16b6-4624-bba3-ee8ff5d0f90d": {
@@ -42577,7 +42577,7 @@
     "e8e696f2-23e9-4021-95e0-fe24d2a40c66": {
       "firstSeenAt": "2026-11-05T20:07:54.308Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-05T00:00:00.000Z",
       "skills": [
@@ -42601,7 +42601,7 @@
     "442b5113-7082-4292-b819-b7a1d47dbb7b": {
       "firstSeenAt": "2026-11-05T20:07:54.308Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-05T00:00:00.000Z",
       "skills": [
@@ -42718,7 +42718,7 @@
     "c5e5858a-87d2-49ff-91f2-2ce7702e9047": {
       "firstSeenAt": "2026-11-06T01:39:55.226Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "skills": [
@@ -43121,8 +43121,8 @@
     "735655c4-f70b-4be5-ba86-d6fd7a348457": {
       "firstSeenAt": "2026-11-06T11:11:58.640Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "skills": [
         "C#",
@@ -43367,7 +43367,7 @@
     "dce9fd9f-e2c7-4cce-ac21-2cdf97ae4509": {
       "firstSeenAt": "2026-11-06T19:34:00.490Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-06T00:00:00.000Z",
       "skills": [
@@ -43473,8 +43473,8 @@
     },
     "c35a9168-9923-4395-bcca-05777cef1cdc": {
       "firstSeenAt": "2026-11-07T00:59:18.272Z",
-      "strikes": 7,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 8,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed"
     },
     "78a45f13-38fa-4431-81c9-b4d182f1a027": {
@@ -43847,7 +43847,7 @@
     "aabb6bc2-6230-4e0f-aa9d-24371647b689": {
       "firstSeenAt": "2026-11-07T00:59:18.272Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "4b21b691-3465-4007-add7-aeb6cdb3ba00": {
@@ -43957,7 +43957,7 @@
     "9237b851-8d7c-4ff4-835b-21c9a1125fa1": {
       "firstSeenAt": "2026-11-09T22:31:42.669Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-09T00:00:00.000Z",
       "skills": [
@@ -43977,13 +43977,13 @@
     "3eea2d75-ce28-4813-8c57-7ebbd52e2fa2": {
       "firstSeenAt": "2026-11-09T22:31:42.669Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "0f772ef3-bf68-469c-8f4e-85239e83014d": {
       "firstSeenAt": "2026-11-09T22:31:42.669Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "c8c804f9-c25c-4c84-92f3-f6d5d3544b52": {
@@ -44315,8 +44315,8 @@
     "705e5826-affc-452d-a27d-d5d1b43a091e": {
       "firstSeenAt": "2026-11-10T07:30:54.743Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-11-23T00:00:00.000Z",
       "skills": [
         "Java",
@@ -44454,7 +44454,7 @@
     "78f881bd-6ece-4393-aaf1-e81fd8596d88": {
       "firstSeenAt": "2026-11-10T07:30:54.743Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "b90323c9-0bc8-4283-aa0f-b384fce8003f": {
@@ -44573,8 +44573,8 @@
     "db183b6e-7d41-477f-9b23-f7e8518745e7": {
       "firstSeenAt": "2026-11-10T07:30:54.743Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "skills": [
         "Distributed Systems"
@@ -44679,7 +44679,7 @@
     "bacd854c-f3b3-40b9-b7b1-a0511c2e41b2": {
       "firstSeenAt": "2026-11-10T17:10:11.385Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "30bcdd6c-3fac-42e1-a4ef-2da1711b4cae": {
@@ -44697,13 +44697,13 @@
     "3fb8b7bd-86cb-4d5f-ab4d-109326b3686b": {
       "firstSeenAt": "2026-11-10T17:10:11.385Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "4b696a25-371d-4850-bd83-a776f749aa20": {
       "firstSeenAt": "2026-11-10T17:10:11.385Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "e6830c63-857b-4f03-83ac-bb0149515d2d": {
@@ -44783,7 +44783,7 @@
     "e6fb5000-2e1c-4620-a9c8-da52d2e6ca4d": {
       "firstSeenAt": "2026-11-10T17:10:11.385Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "6f89592c-cad0-4384-8d65-14460588b283": {
@@ -44857,7 +44857,7 @@
     "dc2466dc-e133-4a6f-83df-7f4f3354eb6b": {
       "firstSeenAt": "2026-11-10T17:10:11.385Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "skills": [
@@ -44922,7 +44922,7 @@
     "7e72d2cd-9045-4a9f-951e-e816064fd1cd": {
       "firstSeenAt": "2026-11-11T06:48:32.712Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "skills": [],
@@ -45214,7 +45214,7 @@
     "c120e840-2885-40e3-8061-0b63ca8cd259": {
       "firstSeenAt": "2026-11-11T06:48:32.712Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "d27935e2-b777-47ac-9429-642f80bc24e4": {
@@ -45674,7 +45674,7 @@
     "147dd9d6-d48b-4893-a8f0-0fbd709ad7cd": {
       "firstSeenAt": "2026-11-11T17:17:30.611Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "1982a165-a74a-476f-8ebb-5136a38d056d": {
@@ -45994,8 +45994,8 @@
     "f865a3d4-ed0b-49c0-89c5-e6ce47db6f5a": {
       "firstSeenAt": "2026-11-12T00:51:55.476Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-11-11T00:00:00.000Z",
       "skills": [
         "C",
@@ -46015,7 +46015,7 @@
     "3dfa0fc8-0607-42b8-b7e9-8d05ad28e891": {
       "firstSeenAt": "2026-11-12T00:51:55.476Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-11T00:00:00.000Z",
       "skills": [
@@ -46070,8 +46070,8 @@
     "c3014c87-ec26-4022-be89-770beb5f1b96": {
       "firstSeenAt": "2026-11-12T11:31:09.735Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-11-11T00:00:00.000Z",
       "skills": [
         "C",
@@ -46603,8 +46603,8 @@
     "40f272f0-0fd5-47cf-9442-284ef60ed9c8": {
       "firstSeenAt": "2026-11-13T01:58:05.438Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-11-24T00:00:00.000Z",
       "skills": [
         "Python",
@@ -46854,7 +46854,7 @@
     "3c780232-197d-4999-82a6-c1dc3d3ae1f7": {
       "firstSeenAt": "2026-11-13T01:58:05.438Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-12T00:00:00.000Z",
       "skills": [
@@ -46916,7 +46916,7 @@
     "4b670ef1-9387-456b-83ba-63fe3c0b0dc2": {
       "firstSeenAt": "2026-11-13T01:58:05.438Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "58ca9177-7b2c-4472-8fe2-05c124cca7dd": {
@@ -47319,8 +47319,8 @@
     "1e57aae0-09f4-42db-80ed-6aee2ff1121a": {
       "firstSeenAt": "2026-11-14T18:19:08.798Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-11-13T00:00:00.000Z",
       "skills": [
         "SQL",
@@ -47431,7 +47431,7 @@
     "008cb674-f57a-4a6c-8865-05d831611eb9": {
       "firstSeenAt": "2026-11-15T16:28:23.381Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-10-08T00:00:00.000Z",
       "skills": [
@@ -47661,7 +47661,7 @@
     "c3097cfc-65e3-4288-81bb-b628a4d7683f": {
       "firstSeenAt": "2026-11-17T04:00:14.555Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "C++",
@@ -47793,7 +47793,7 @@
     "9b07113a-678a-41b9-bb98-fd8e35931087": {
       "firstSeenAt": "2026-11-17T04:00:14.555Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "C++",
@@ -48144,8 +48144,8 @@
     },
     "11f69ae2-522e-4819-8898-d55df90e6226": {
       "firstSeenAt": "2026-11-18T01:02:31.495Z",
-      "strikes": 17,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 18,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed",
       "skills": [],
       "softSkills": [
@@ -48261,8 +48261,8 @@
     "60ea7bb5-3160-449a-9e8c-df9e0b2b6839": {
       "firstSeenAt": "2026-11-18T20:44:09.177Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "skills": [
         "Python",
@@ -48392,7 +48392,7 @@
     "dd7e4a73-a780-435c-a813-3c63f5bf274f": {
       "firstSeenAt": "2026-11-19T02:40:17.332Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "ed7434b9-376e-4899-b642-573225c9c7c9": {
@@ -48988,7 +48988,7 @@
     "13c32eb8-bd6f-44c0-8712-a175bf12a091": {
       "firstSeenAt": "2026-11-21T02:33:47.845Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open"
     },
     "c1b5275b-0bf4-44a0-8adb-dbfdc54127d3": {
@@ -49085,7 +49085,7 @@
     "ea6f9242-a347-4b62-84f1-9e5e84e5ba50": {
       "firstSeenAt": "2026-11-21T02:33:47.845Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open"
     },
     "a5485083-cfbd-4ff6-9b07-9cdf7b51cc81": {
@@ -49103,7 +49103,7 @@
     "fb30b26f-1f42-4d94-aaa2-6a6f1cd3af84": {
       "firstSeenAt": "2026-11-21T02:33:47.845Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open"
     },
     "83837a5d-35ff-46a0-b8ae-738e607d33c5": {
@@ -49174,8 +49174,8 @@
     "fe1b3680-b402-4413-a522-d43c7499a5a9": {
       "firstSeenAt": "2026-11-21T11:27:25.650Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "skills": [
         "CSS",
@@ -49265,7 +49265,7 @@
     "fbc36d2d-35f9-4bfd-8880-eacd9e2756cc": {
       "firstSeenAt": "2026-11-21T19:30:54.291Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-18T00:00:00.000Z",
       "skills": [
@@ -49289,7 +49289,7 @@
     "2f9d52bb-ed7d-407a-b2db-ba4eaffe95b9": {
       "firstSeenAt": "2026-11-21T19:30:54.291Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-19T00:00:00.000Z",
       "skills": [
@@ -49322,7 +49322,7 @@
     "2d4366bb-aa7e-4018-877a-29d631e3f8b6": {
       "firstSeenAt": "2026-11-22T01:26:13.221Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "skills": [
@@ -49422,7 +49422,7 @@
     "955f9057-3b81-448d-8411-92be965c2e8a": {
       "firstSeenAt": "2026-11-23T13:16:47.716Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-03T00:00:00.000Z",
       "skills": [
@@ -49571,7 +49571,7 @@
     "f4ef9827-4f9e-4b9b-8359-e2c86ae192c9": {
       "firstSeenAt": "2026-11-24T02:23:26.374Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "Rust",
@@ -49610,7 +49610,7 @@
     "371f3fc2-df75-4478-a3c1-902ce972609f": {
       "firstSeenAt": "2026-11-24T02:23:26.374Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "Frontend Development",
@@ -49651,8 +49651,8 @@
     },
     "225c690b-8396-44d6-946a-9df808bff1e7": {
       "firstSeenAt": "2026-11-24T02:23:26.374Z",
-      "strikes": 67,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 68,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed"
     },
     "5e5339f2-ae06-4a87-8ccb-aaeb76d60882": {
@@ -49762,8 +49762,8 @@
     },
     "94a72a59-20ae-4fcc-a654-f08453eb1a00": {
       "firstSeenAt": "2026-11-24T02:23:26.374Z",
-      "strikes": 67,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 68,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed"
     },
     "c9b6e057-a2e6-4569-82c2-9e595b27ae5b": {
@@ -50159,8 +50159,8 @@
     },
     "5bf8dfe3-4db3-4a58-bae6-a6583727fe02": {
       "firstSeenAt": "2026-11-24T23:57:41.858Z",
-      "strikes": 7,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 8,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed",
       "publishedAt": "2026-11-24T15:16:24.662Z"
     },
@@ -50196,7 +50196,7 @@
     "d5a30e45-f930-4281-8553-61e6a7d76bb3": {
       "firstSeenAt": "2026-11-25T08:52:42.011Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "Machine Learning"
@@ -50398,7 +50398,7 @@
     "540a8cd1-224d-43b7-bcd1-e081d9e57ed7": {
       "firstSeenAt": "2026-11-25T19:26:44.652Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "REST APIs",
@@ -50601,7 +50601,7 @@
     "18fb7fb1-2e9a-4339-bab0-009982dfb6c8": {
       "firstSeenAt": "2026-11-26T17:07:23.422Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-24T00:00:00.000Z",
       "skills": [
@@ -50742,7 +50742,7 @@
     "3bac23c2-132f-4250-8ad2-c05a6d8f2f88": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "skills": [
@@ -50766,8 +50766,8 @@
     "cc3eb44f-cec2-458d-ba80-caed446ec1ac": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-11-05T00:00:00.000Z",
       "skills": [
         "MATLAB",
@@ -50786,8 +50786,8 @@
     "5e92ae74-a665-424e-afd4-89e22a8f6c67": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-11-16T00:00:00.000Z",
       "skills": [
         "REST APIs",
@@ -50824,7 +50824,7 @@
     "71d0cde7-4449-4c1f-ae52-73544e274b3f": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "skills": [
@@ -50888,7 +50888,7 @@
     "0088827d-b7eb-43e6-859e-8a9dc7b56bc7": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "skills": [
@@ -50934,8 +50934,8 @@
     "8fc4d076-9ba1-4609-ad0f-a2f843fcda6a": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "skills": [
         "C#",
@@ -50992,7 +50992,7 @@
     "566d25ac-1782-4487-b932-af3384997bda": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "skills": [
@@ -51008,8 +51008,8 @@
     "f1261251-8510-4ae7-9b97-a5e245799187": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "skills": [
         "Python",
@@ -51032,7 +51032,7 @@
     "d0993388-3885-4832-906b-e548b1224d09": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "skills": [
@@ -51056,8 +51056,8 @@
     "bfe76672-c2b2-4e3b-b67e-2f0fa5d94aa8": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "skills": [
         "C++",
@@ -51080,8 +51080,8 @@
     "9eedabd2-5065-42a7-85b6-681f7d4d0dc9": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "skills": [
         "Python",
@@ -51104,8 +51104,8 @@
     "0020fd6d-343e-4c17-ab41-a9d3d7c6c648": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "skills": [
         "C#",
@@ -51128,8 +51128,8 @@
     "a91bd85b-9b89-48e4-862e-f62215b42537": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "skills": [
         "C#",
@@ -51176,8 +51176,8 @@
     "4697bb13-acc9-434d-91d4-4787cc82510c": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "skills": [
         "Full-Stack Development",
@@ -51200,8 +51200,8 @@
     "3e811bdb-1ce3-43d7-a618-e245b46faddf": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "skills": [
         "C++",
@@ -51260,7 +51260,7 @@
     "75561522-d04f-4b4c-a0a7-667fef0736ba": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "skills": [
@@ -51284,7 +51284,7 @@
     "467d5f13-7617-4683-a767-6f2732f8a20b": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "skills": [
@@ -51308,7 +51308,7 @@
     "0d7f3334-a2be-4353-86dc-4628c5717a0c": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "skills": [
@@ -51332,7 +51332,7 @@
     "d9d1d0b5-63cc-4084-bc8f-43fe5ddacd8c": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-23T00:00:00.000Z",
       "skills": [
@@ -51355,8 +51355,8 @@
     "6a03bb91-ba2e-4582-9a99-96238613860c": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-11-23T00:00:00.000Z",
       "skills": [],
       "softSkills": [
@@ -51392,7 +51392,7 @@
     "e5e3b35b-a533-4125-80b2-4b9718435c5e": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-07T00:00:00.000Z",
       "skills": [
@@ -51415,8 +51415,8 @@
     "edb65559-9a2a-4966-85a2-16f1d9b37f51": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "skills": [
         "C++",
@@ -51439,7 +51439,7 @@
     "d470dba8-dbb2-431f-84d3-736a6df8260c": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-23T00:00:00.000Z",
       "skills": [
@@ -51462,7 +51462,7 @@
     "7d4f8705-ebbb-4b61-9c33-5a5ca5b0c16f": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "skills": [
@@ -51577,7 +51577,7 @@
     "b4d1cbd8-4fb0-4c50-83ea-3456ca90ba58": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-18T00:00:00.000Z",
       "skills": [
@@ -51601,7 +51601,7 @@
     "6a09d1f5-a983-4dd7-8ce6-f9d07492dd77": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "skills": [
@@ -51621,7 +51621,7 @@
     "81705cb3-3207-47c1-8ad7-1e199da95254": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-23T00:00:00.000Z",
       "skills": [
@@ -51747,7 +51747,7 @@
     "2c27e9cd-318e-499c-8235-efb4828ce426": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-16T00:00:00.000Z",
       "skills": [
@@ -51813,7 +51813,7 @@
     "c2f429c5-f9e2-4bd9-921c-2996bbc05b86": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "skills": [
@@ -51835,8 +51835,8 @@
     "1b959d61-7151-4278-abe6-8493db351b1c": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "skills": [
         "C#",
@@ -51857,8 +51857,8 @@
     "6bc80222-b5a6-4470-a96e-7441ded14c6c": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "skills": [
         "C#",
@@ -51881,7 +51881,7 @@
     "5590f2a4-50a6-4c18-864f-6ccf5417f764": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-16T00:00:00.000Z",
       "skills": [
@@ -51909,7 +51909,7 @@
     "894f325c-2d6a-45d3-8698-9d599ec20cab": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "skills": [
@@ -52083,7 +52083,7 @@
     "53b6dcda-6a9e-45ef-b86f-b227e0d9b150": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-19T00:00:00.000Z",
       "skills": [
@@ -52119,8 +52119,8 @@
     "a11c01a2-e428-47b6-98ab-c2c124d56edf": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-11-23T00:00:00.000Z",
       "skills": [
         "C",
@@ -52142,7 +52142,7 @@
     "133e6e5a-9134-41aa-8944-c19c3b6eb635": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-24T00:00:00.000Z",
       "skills": [
@@ -52160,8 +52160,8 @@
     "4675978f-c273-4de8-900c-6225d0ef61f2": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-11-19T00:00:00.000Z",
       "skills": [
         "C",
@@ -52175,8 +52175,8 @@
     "bff75bb9-d2e0-4d28-8be4-8215f1091a5f": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-11-19T00:00:00.000Z",
       "skills": [
         "C++",
@@ -52241,7 +52241,7 @@
     "189fbcde-4caf-4f27-b97f-81d43dabec99": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-23T00:00:00.000Z",
       "skills": [
@@ -52305,7 +52305,7 @@
     "4fd33344-221e-4007-bbfb-428722b0c01c": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-23T00:00:00.000Z",
       "skills": [
@@ -52329,7 +52329,7 @@
     "65337ba7-5b47-4235-a798-2ab28a26242a": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-23T00:00:00.000Z",
       "skills": [
@@ -52396,7 +52396,7 @@
     "bdfd9295-6ecb-4e65-944a-d1c5943d2d41": {
       "firstSeenAt": "2026-11-28T08:07:46.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-24T00:00:00.000Z",
       "skills": [
@@ -52464,8 +52464,8 @@
     "17a13553-3723-4841-bb49-b6cbc0c78591": {
       "firstSeenAt": "2026-11-29T07:43:59.026Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-09-09T00:00:00.000Z",
       "skills": [
         "C++"
@@ -52478,8 +52478,8 @@
     "96096863-3345-4809-bfaa-50340dd58a0f": {
       "firstSeenAt": "2026-11-29T07:43:59.026Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-11-06T00:00:00.000Z",
       "skills": [
         "C++"
@@ -52676,7 +52676,7 @@
     "fdf2d3e7-cd51-4d49-8ca7-ca4c68cac8d9": {
       "firstSeenAt": "2026-12-01T05:54:54.919Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "3b6c2dc4-9ba9-40ac-8819-8d5285bd9987": {
@@ -52719,7 +52719,7 @@
     "96c52527-6702-49dd-8d08-00efb7dfbb22": {
       "firstSeenAt": "2026-12-01T05:54:54.919Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "skills": [
@@ -52801,8 +52801,8 @@
     "54dcd92f-28db-48f0-8267-85b52e2840d9": {
       "firstSeenAt": "2026-12-01T05:54:54.919Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "skills": [],
       "softSkills": [
@@ -52815,7 +52815,7 @@
     "1dfbe1ad-afef-4549-8b6c-f8a31087ab3b": {
       "firstSeenAt": "2026-12-01T05:54:54.919Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "8048e503-59e2-4c77-8cc6-ed34bd08e038": {
@@ -52911,8 +52911,8 @@
     "423e873b-759f-43e5-a329-b9daf5763c5c": {
       "firstSeenAt": "2026-12-01T05:54:54.919Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-12-22T00:00:00.000Z",
       "skills": [
         "AWS",
@@ -53051,7 +53051,7 @@
     "21cf3bf4-2698-4ea1-8926-1ce2d133ffba": {
       "firstSeenAt": "2026-12-01T05:54:54.919Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-03T00:00:00.000Z",
       "skills": [
@@ -53281,7 +53281,7 @@
     "cc6b1096-954a-4ade-8be3-ff4be76454f0": {
       "firstSeenAt": "2026-12-02T03:08:14.059Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "C#",
@@ -53304,7 +53304,7 @@
     "bf6dce82-938f-4cf9-a139-4fa75655059d": {
       "firstSeenAt": "2026-12-02T03:08:14.059Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "skills": [
@@ -53373,8 +53373,8 @@
     "e56c2107-edb3-4734-b87c-e6483f123bb1": {
       "firstSeenAt": "2026-12-02T03:08:14.059Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "skills": [
         "C#",
@@ -53439,7 +53439,7 @@
     "c22333ae-2e21-40d2-ac7b-ec4c3457a9b9": {
       "firstSeenAt": "2026-12-02T03:08:14.059Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "e5139f16-ceae-4690-abaa-5e3cfc987386": {
@@ -53462,7 +53462,7 @@
     "56e1dfac-300d-4571-981a-cbd476545e9c": {
       "firstSeenAt": "2026-12-02T03:08:14.059Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "skills": [],
@@ -53476,7 +53476,7 @@
     "1c6d54e0-4fdf-41a8-93e1-e3c201ed7943": {
       "firstSeenAt": "2026-12-02T03:08:14.059Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "CSS",
@@ -53560,7 +53560,7 @@
     "daf99b0e-4371-462e-b53a-e14ed9293896": {
       "firstSeenAt": "2026-12-02T03:08:14.059Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "skills": [
@@ -53577,7 +53577,7 @@
     "3936edfa-1c72-4add-97a4-971f7be1c637": {
       "firstSeenAt": "2026-12-02T03:08:14.059Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "skills": [
@@ -53606,7 +53606,7 @@
     "0ce78668-9c34-4a29-95da-7b42b730b094": {
       "firstSeenAt": "2026-12-02T03:08:14.059Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "skills": [
@@ -53730,7 +53730,7 @@
     "09883111-1a30-42d3-96e7-8e745b882866": {
       "firstSeenAt": "2026-12-02T03:08:14.059Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "skills": [
@@ -53784,7 +53784,7 @@
     "c3c4633b-4ed0-4909-b215-f1f701843bcf": {
       "firstSeenAt": "2026-12-03T02:43:20.639Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "skills": [
@@ -53803,7 +53803,7 @@
     "17cb816e-ab0f-43ed-a7fe-630f4e5e44d7": {
       "firstSeenAt": "2026-12-03T02:43:20.639Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "skills": [
@@ -53819,7 +53819,7 @@
     "46f334fc-c4fd-46ce-87c9-867983a2397f": {
       "firstSeenAt": "2026-12-03T02:43:20.639Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open",
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "skills": [],
@@ -53833,7 +53833,7 @@
     "e776f9ee-f54c-42a8-b725-85cbf02e1208": {
       "firstSeenAt": "2026-12-03T02:43:20.639Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "b688d90e-608e-4721-bdbf-1bf797649f91": {
@@ -53860,7 +53860,7 @@
     "049e71f8-3beb-4b14-8569-e8b0ff0394a6": {
       "firstSeenAt": "2026-12-03T02:43:20.639Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open",
       "skills": [
         "C++",
@@ -53946,7 +53946,7 @@
     "a3a86912-5f4e-4ac4-b6e0-69b086f9f010": {
       "firstSeenAt": "2026-12-03T02:43:20.639Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "91205168-ca2d-4590-94ec-88fb09098ae6": {
@@ -54039,8 +54039,8 @@
     "91e76e3c-b141-4d2f-b55a-18741a8609c2": {
       "firstSeenAt": "2026-12-03T02:43:20.639Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "skills": [
         "SQL",
@@ -54137,7 +54137,7 @@
     "d0d1a2f8-1689-416e-9de3-907945a40d58": {
       "firstSeenAt": "2026-12-03T02:43:20.639Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-07T00:00:00.000Z",
       "skills": [
@@ -54302,8 +54302,8 @@
     "277f6a4a-edc5-4fe5-bf32-56e41c56c932": {
       "firstSeenAt": "2026-12-04T04:35:51.498Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-12-03T00:00:00.000Z",
       "skills": [
         "Python",
@@ -54441,7 +54441,7 @@
     "a5acdfe8-d038-472e-bc4d-49b96b756367": {
       "firstSeenAt": "2026-12-04T04:35:51.498Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "REST APIs",
@@ -54464,8 +54464,8 @@
     "af768959-b110-4ecf-84f3-6c1148591f6b": {
       "firstSeenAt": "2026-12-04T04:35:51.498Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-12-03T00:00:00.000Z",
       "skills": [
         "C",
@@ -54580,7 +54580,7 @@
     "11dd9b32-ae9e-460c-958f-69deff33ee49": {
       "firstSeenAt": "2026-12-04T04:35:51.498Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "9c29dbc8-cb0e-4206-8a66-5c62e2be5560": {
@@ -54716,7 +54716,7 @@
     "ea7f063a-652f-4ce4-bfa5-dfaaebcbf1f0": {
       "firstSeenAt": "2026-12-04T22:38:12.552Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "skills": [
@@ -54752,7 +54752,7 @@
     "3dae7c70-da42-46cf-b5cd-6111792c080c": {
       "firstSeenAt": "2026-12-05T08:05:49.385Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "Security"
@@ -54763,7 +54763,7 @@
     "6b40d21a-c1fb-40c7-867b-c093208634df": {
       "firstSeenAt": "2026-12-05T08:05:49.385Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "skills": [
@@ -54899,13 +54899,13 @@
     "f13352d4-3dbc-4fe3-96c7-d318271fd3c1": {
       "firstSeenAt": "2026-12-05T08:05:49.385Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "e48f9440-9bcc-4b3a-8972-a54fc764bbc1": {
       "firstSeenAt": "2026-12-05T08:05:49.385Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "8e2cbe53-f1e9-40ac-b13e-5525a58c8eb8": {
@@ -54994,7 +54994,7 @@
     "4abe913c-5aad-4235-8bd4-15ae51ff9496": {
       "firstSeenAt": "2026-12-05T08:05:49.385Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "skills": [
@@ -55065,7 +55065,7 @@
     "000a3aae-8aed-4224-9d84-d8e642e92b34": {
       "firstSeenAt": "2026-12-05T08:05:49.385Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "skills": [
@@ -55204,7 +55204,7 @@
     "47254cbe-8e4e-4823-9498-2c31032a6739": {
       "firstSeenAt": "2026-12-05T08:05:49.385Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "skills": [
@@ -55223,8 +55223,8 @@
     "c08ecf7c-eb88-4543-842e-7c86506772c7": {
       "firstSeenAt": "2026-12-06T00:18:27.240Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-12-05T00:00:00.000Z",
       "skills": [
         "C#",
@@ -55369,8 +55369,8 @@
     },
     "68caa801-ba48-4584-94dd-655e4aa29e97": {
       "firstSeenAt": "2026-12-07T13:52:51.081Z",
-      "strikes": 38,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 39,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed"
     },
     "e25f0ff0-93f0-4496-a1b9-21a761e1704e": {
@@ -55407,7 +55407,7 @@
     "53b313c0-e04d-47d4-b27f-74f6bc7371ae": {
       "firstSeenAt": "2026-12-08T04:29:50.178Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-07T00:00:00.000Z",
       "skills": [
@@ -55453,7 +55453,7 @@
     "feb00904-55ab-4b9b-9b5c-7fc84f1dd85a": {
       "firstSeenAt": "2026-12-08T04:29:50.178Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-07T00:00:00.000Z",
       "skills": [
@@ -55475,7 +55475,7 @@
     "aed8387a-a5c5-4d70-8789-73b0945099a2": {
       "firstSeenAt": "2026-12-08T04:29:50.178Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-07T00:00:00.000Z",
       "skills": [
@@ -55640,8 +55640,8 @@
     "35d6ed5d-8944-445e-8a68-a45e5117476e": {
       "firstSeenAt": "2026-12-08T04:29:50.178Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-12-07T00:00:00.000Z",
       "skills": [
         "Generative AI"
@@ -55749,7 +55749,7 @@
     "008acc1e-c173-43c1-aadf-6d555d905d25": {
       "firstSeenAt": "2026-12-08T04:29:50.178Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "e82a2ebc-8e93-4555-af7a-c311c1ad3b6f": {
@@ -55819,7 +55819,7 @@
     "9151d804-7ae3-47a9-aa5e-e025f3dd89b0": {
       "firstSeenAt": "2026-12-08T04:29:50.178Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-10T00:00:00.000Z",
       "skills": [
@@ -55879,7 +55879,7 @@
     "6b4bf2f4-520c-443a-a366-8a6e611e737a": {
       "firstSeenAt": "2026-12-08T04:29:50.178Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-07T00:00:00.000Z",
       "skills": [
@@ -56002,13 +56002,13 @@
     "b1159376-0ef1-49f2-8839-3f739344085a": {
       "firstSeenAt": "2026-12-08T18:50:22.134Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "2f29b3a8-2136-4b6b-8718-d92c37e373da": {
       "firstSeenAt": "2026-12-08T18:50:22.134Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-09T00:00:00.000Z",
       "skills": [
@@ -56026,8 +56026,8 @@
     "3d06cf48-d0d6-44ed-8270-845df2518af0": {
       "firstSeenAt": "2026-12-08T18:50:22.134Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "skills": [
         "CSS",
@@ -56057,8 +56057,8 @@
     "bd306e49-f421-4641-bfb3-23ea37ddb4e4": {
       "firstSeenAt": "2026-12-08T18:50:22.134Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "skills": [
         "TypeScript",
@@ -56116,8 +56116,8 @@
     "ecc216ce-6c5a-415a-b6cf-b760c7ec567c": {
       "firstSeenAt": "2026-12-09T05:56:57.130Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "skills": [
         "HTML",
@@ -56134,7 +56134,7 @@
     "89b883c0-d9ea-4bbc-88ff-bbf37d853bcd": {
       "firstSeenAt": "2026-12-09T05:56:57.130Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "CSS",
@@ -56200,7 +56200,7 @@
     "03cdd392-654a-4971-938f-f6e941666ffe": {
       "firstSeenAt": "2026-12-09T05:56:57.130Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "skills": [
@@ -56389,7 +56389,7 @@
     "0858e5e0-a1c9-426b-b27f-8cbcd6a9e53d": {
       "firstSeenAt": "2026-12-09T05:56:57.130Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open",
       "skills": [
         "C#",
@@ -56411,7 +56411,7 @@
     "280e9ae1-d77e-4c80-b2db-6c5e063e2e48": {
       "firstSeenAt": "2026-12-09T05:56:57.130Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "7e9e8b87-0fde-4f29-9cc6-fe864d7ce501": {
@@ -56535,13 +56535,13 @@
     "6fa6e980-b34d-494b-8bcb-f5e1a79e30ea": {
       "firstSeenAt": "2026-12-09T05:56:57.130Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "2949444c-eaf0-4b96-acf7-3ebb615fe164": {
       "firstSeenAt": "2026-12-09T05:56:57.130Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "skills": [
@@ -56661,13 +56661,13 @@
     "befc3174-f77c-4bbe-9238-16c9a201134b": {
       "firstSeenAt": "2026-12-09T21:25:01.677Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "7c373fdc-d1fa-4b6b-a1da-e05f92699bce": {
       "firstSeenAt": "2026-12-09T21:25:01.677Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-09T00:00:00.000Z",
       "skills": [
@@ -56711,7 +56711,7 @@
     "5774c34f-d7bb-4224-ad92-641e5da1f0e6": {
       "firstSeenAt": "2026-12-10T14:37:51.471Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-09T00:00:00.000Z",
       "skills": [
@@ -56986,13 +56986,13 @@
     "8805197a-09eb-4fc7-9b76-01d7283a84f1": {
       "firstSeenAt": "2026-12-10T14:37:51.471Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "739eb688-a04e-4f00-8f2e-59c3116e0c56": {
       "firstSeenAt": "2026-12-10T14:37:51.471Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "e04552c3-e7b9-4f1c-b30f-985fd4bf7839": {
@@ -57060,7 +57060,7 @@
     "fec06a2b-5901-4de2-b420-d67dde04d674": {
       "firstSeenAt": "2026-12-11T07:41:17.523Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-10T00:00:00.000Z",
       "skills": [
@@ -57129,7 +57129,7 @@
     "c4157ca6-6683-4211-a89c-4017ce63e8bf": {
       "firstSeenAt": "2026-12-11T07:41:17.523Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "70becc30-f817-4f97-8c29-6199657a38bf": {
@@ -57187,7 +57187,7 @@
     "8567866e-8665-4470-9756-de5bb522405e": {
       "firstSeenAt": "2026-12-11T07:41:17.523Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "091402ad-68ba-4fc6-bfe6-05f19f115bb0": {
@@ -57199,7 +57199,7 @@
     "071ff8ba-0296-491c-bb56-3965a546e2af": {
       "firstSeenAt": "2026-12-11T07:41:17.523Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-10T00:00:00.000Z",
       "skills": [
@@ -57285,7 +57285,7 @@
     "101d6572-fe83-4162-8337-567e0ee11ed5": {
       "firstSeenAt": "2026-12-11T07:41:17.523Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "Java",
@@ -57433,8 +57433,8 @@
     "23fbc7ea-5f2d-4010-a5c0-b0a28224e4c9": {
       "firstSeenAt": "2026-12-11T07:41:17.523Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-12-10T00:00:00.000Z",
       "skills": [
         "AWS",
@@ -57518,7 +57518,7 @@
     "7ac11194-21d7-409f-a276-eaa0473c279a": {
       "firstSeenAt": "2026-12-11T07:41:17.523Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-10T00:00:00.000Z",
       "skills": [
@@ -57548,7 +57548,7 @@
     "1b4c62fa-cacc-4b8f-83f9-0b6e8ba11151": {
       "firstSeenAt": "2026-12-12T02:38:42.521Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-10T00:00:00.000Z",
       "skills": [
@@ -57646,7 +57646,7 @@
     "0664462a-9d7a-4e2a-8b85-6e48306bd423": {
       "firstSeenAt": "2026-12-12T02:38:42.521Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "d39beb77-3c15-49b6-8a52-40a711874804": {
@@ -57897,7 +57897,7 @@
     "038b8525-cafe-47ed-8d81-21340785a639": {
       "firstSeenAt": "2026-12-12T02:38:42.521Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         ".NET",
@@ -57944,7 +57944,7 @@
     "e230a3a3-8725-4cd1-ba3b-ec5cd80fddba": {
       "firstSeenAt": "2026-12-12T02:38:42.521Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "a8d2e913-938f-4b09-baae-92c8faa89a91": {
@@ -58082,7 +58082,7 @@
     "c059d7ba-bf10-4673-9e08-f4b6f78afacc": {
       "firstSeenAt": "2026-12-12T02:38:42.521Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-22T00:00:00.000Z",
       "skills": [
@@ -58106,7 +58106,7 @@
     "71507092-066d-4094-8f56-c1fc0c61e782": {
       "firstSeenAt": "2026-12-12T02:38:42.521Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-22T00:00:00.000Z",
       "skills": [
@@ -58130,7 +58130,7 @@
     "adde9f92-2d26-4bc3-aaa4-c05971d05d30": {
       "firstSeenAt": "2026-12-12T02:38:42.521Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-22T00:00:00.000Z",
       "skills": [
@@ -58262,7 +58262,7 @@
     "f5bdf702-20cc-40d9-b711-978e3dc12884": {
       "firstSeenAt": "2026-12-14T19:43:19.987Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "skills": [
@@ -58284,7 +58284,7 @@
     "acf80d35-006f-44b1-b1c7-f57dcdf1c154": {
       "firstSeenAt": "2026-12-14T19:43:19.987Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "skills": [
@@ -58308,8 +58308,8 @@
     "87e84734-a277-44ae-9575-c848a06708a5": {
       "firstSeenAt": "2026-12-14T19:43:19.987Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "skills": [
         "C#",
@@ -58332,7 +58332,7 @@
     "3dc2d754-9edb-425c-b6c3-08a38713e5ad": {
       "firstSeenAt": "2026-12-14T19:43:19.987Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "skills": [
@@ -58356,7 +58356,7 @@
     "06c97586-77a3-40fd-b95f-215037179d61": {
       "firstSeenAt": "2026-12-14T19:43:19.987Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "skills": [
@@ -58376,7 +58376,7 @@
     "6ebfbc0e-b927-485a-a78e-033f9f5e92bf": {
       "firstSeenAt": "2026-12-14T19:43:19.987Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "skills": [
@@ -58396,7 +58396,7 @@
     "de6331fa-0318-4b3d-a48e-de1cad7a8e3a": {
       "firstSeenAt": "2026-12-14T19:43:19.987Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "skills": [
@@ -58420,7 +58420,7 @@
     "a563bc15-fdbd-43db-8c8e-f016ebd45b55": {
       "firstSeenAt": "2026-12-14T19:43:19.987Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "skills": [
@@ -58440,7 +58440,7 @@
     "560d8971-f825-4045-b741-db3b0df5f1c8": {
       "firstSeenAt": "2026-12-14T19:43:19.987Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "skills": [
@@ -58464,7 +58464,7 @@
     "43ddcf19-678d-4b24-8f92-45e309c409d3": {
       "firstSeenAt": "2026-12-14T19:43:19.987Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "skills": [
@@ -58488,7 +58488,7 @@
     "148b67e9-a028-4168-8db0-04635c64dd33": {
       "firstSeenAt": "2026-12-14T19:43:19.987Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "skills": [
@@ -58510,7 +58510,7 @@
     "cfe880b5-edc0-4432-b893-cfc3bc9e71aa": {
       "firstSeenAt": "2026-12-14T19:43:19.987Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "aa65ff07-6333-4f82-9aff-88f9d864dae4": {
@@ -58613,7 +58613,7 @@
     "a1ae64d8-da16-4b6d-baf0-6b7f4969aab6": {
       "firstSeenAt": "2026-12-14T19:43:19.987Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "CSS",
@@ -58627,8 +58627,8 @@
     "fb7941e4-bc91-49b1-ae11-5855ef38ae78": {
       "firstSeenAt": "2026-12-14T19:43:19.987Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "skills": [
         "SQL",
@@ -58651,7 +58651,7 @@
     "e23d1598-51e5-494d-8674-91600a5e5ec6": {
       "firstSeenAt": "2026-12-14T19:43:19.987Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "skills": [
@@ -58744,44 +58744,44 @@
     },
     "6ac6ac76-4b36-4c96-a094-9c4b9a9d9bb7": {
       "firstSeenAt": "2026-12-14T19:43:19.987Z",
-      "strikes": 27,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 28,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed"
     },
     "ffb89946-a69b-44d2-9a2e-70a20c4af016": {
       "firstSeenAt": "2026-12-14T19:43:19.987Z",
-      "strikes": 27,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 28,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed"
     },
     "7135478b-7b4d-4917-add7-7092fdbdd059": {
       "firstSeenAt": "2026-12-14T19:43:19.987Z",
-      "strikes": 27,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 28,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed"
     },
     "0dd08472-8e6d-40b2-a603-f7ae829b72bd": {
       "firstSeenAt": "2026-12-14T19:43:19.987Z",
-      "strikes": 27,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 28,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed"
     },
     "82085b93-5be2-47e5-9fb1-ca777476850b": {
       "firstSeenAt": "2026-12-14T19:43:19.987Z",
-      "strikes": 27,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 28,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed"
     },
     "b31d500f-39e0-46f4-9f3c-830ec7788d95": {
       "firstSeenAt": "2026-12-14T19:43:19.987Z",
-      "strikes": 27,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 28,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed"
     },
     "79fd56c3-6f40-461b-bfc7-d5f9ab05c0e0": {
       "firstSeenAt": "2026-12-14T19:43:19.987Z",
-      "strikes": 27,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 28,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed"
     },
     "34ff10fd-2e06-4f7c-8ed9-41ee2bc9966b": {
@@ -58943,7 +58943,7 @@
     "f1a3df70-4295-4283-9d7a-8dfcf541f0b5": {
       "firstSeenAt": "2026-12-15T15:30:01.737Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "8fc3665c-9175-47d9-893a-30498a48d57b": {
@@ -58973,13 +58973,13 @@
     "1d5f5092-a907-48f6-9191-02de6cf96e5d": {
       "firstSeenAt": "2026-12-15T15:30:01.737Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "10c74ba9-2e7e-4c4c-8be0-02b62e984bcf": {
       "firstSeenAt": "2026-12-15T15:30:01.737Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "Generative AI"
@@ -59038,7 +59038,7 @@
     "8e24bae5-f4f5-45b7-9318-69c3198cdc85": {
       "firstSeenAt": "2026-12-15T15:30:01.737Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "Python",
@@ -59133,7 +59133,7 @@
     "84b77d7a-10d6-45f0-bbf6-f0203ccf011d": {
       "firstSeenAt": "2026-12-15T15:30:01.737Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "Python",
@@ -59180,7 +59180,7 @@
     "ca746136-3d87-47e5-97a9-80a930c9e967": {
       "firstSeenAt": "2026-12-15T15:30:01.737Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "a48677cd-fbfb-468a-9d71-5f2db7309c9e": {
@@ -59206,7 +59206,7 @@
     "8ea8449e-7d42-45a1-9dfb-0e7edf63463a": {
       "firstSeenAt": "2026-12-15T15:30:01.737Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "skills": [
@@ -59347,8 +59347,8 @@
     "6a1c94ea-6f09-40c3-ad64-2eec0798ceb4": {
       "firstSeenAt": "2026-12-15T15:30:01.737Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "skills": [
         "SQL",
@@ -59403,8 +59403,8 @@
     },
     "03f0c2fd-48e2-4db7-b47d-cb2a450e4868": {
       "firstSeenAt": "2026-12-15T15:30:01.737Z",
-      "strikes": 26,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 27,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed"
     },
     "7639233c-2a1c-48d6-a81e-6e1c91a5253b": {
@@ -59422,7 +59422,7 @@
     "60a0afe0-2c68-4d5f-937f-21da567e05a9": {
       "firstSeenAt": "2026-12-15T15:30:01.737Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "skills": [
@@ -59452,7 +59452,7 @@
     "4047db65-e62e-42cf-9e92-81a4b261f778": {
       "firstSeenAt": "2026-12-15T15:30:01.737Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "skills": [
@@ -59490,7 +59490,7 @@
     "c5469abf-d473-4838-abe5-418cf42238c6": {
       "firstSeenAt": "2026-12-15T15:30:01.737Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "a3776356-7058-4240-a1a8-19d139ff2f60": {
@@ -59594,8 +59594,8 @@
     "4946fa27-6e67-48ef-8e6b-8f4c08d8362b": {
       "firstSeenAt": "2026-12-15T15:30:01.737Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "skills": [
         "Full-Stack Development"
@@ -59702,7 +59702,7 @@
     "1dec050c-73b4-4cb1-bdb1-d8f939eca3ae": {
       "firstSeenAt": "2026-12-16T08:43:27.098Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "Python",
@@ -59767,7 +59767,7 @@
     "165e9fb7-c7e4-415b-9a02-b8e47102f235": {
       "firstSeenAt": "2026-12-16T08:43:27.098Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "6c20b20c-144c-45dc-9bab-e5546b386766": {
@@ -59814,7 +59814,7 @@
     "cc8ced05-c150-4083-9a2b-5c205d0fa6a1": {
       "firstSeenAt": "2026-12-16T08:43:27.098Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "skills": [],
@@ -59909,7 +59909,7 @@
     "95b7f218-fa35-4905-ae6a-8a69f61dcfd2": {
       "firstSeenAt": "2026-12-16T08:43:27.098Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "skills": [
@@ -59936,7 +59936,7 @@
     "3523d2e7-4eb0-41b7-8e15-8a8f24c51b0a": {
       "firstSeenAt": "2026-12-16T08:43:27.098Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "R",
@@ -59953,7 +59953,7 @@
     "044e35c3-8534-456b-bcc2-1d0baa6c2476": {
       "firstSeenAt": "2026-12-16T08:43:27.098Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "skills": [
@@ -60131,13 +60131,13 @@
     "adfcaca1-dc8e-4374-9389-0bd85e55e006": {
       "firstSeenAt": "2026-12-16T19:31:55.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "77e6d126-6390-4314-bfaf-1b5bbba76a0e": {
       "firstSeenAt": "2026-12-16T19:31:55.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "skills": [],
@@ -60171,7 +60171,7 @@
     "f3cf019f-2160-494f-9a4f-a778816494f0": {
       "firstSeenAt": "2026-12-16T19:31:55.095Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "skills": [
@@ -60305,8 +60305,8 @@
     "05a35c69-15dd-4ae3-9211-bd14b8de6b01": {
       "firstSeenAt": "2026-12-17T01:50:03.129Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "skills": [
         "Python",
@@ -60325,7 +60325,7 @@
     "1f1dd372-48ef-4a26-81ce-775ea1a89a99": {
       "firstSeenAt": "2026-12-17T01:50:03.129Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "skills": [
@@ -60341,7 +60341,7 @@
     "bf509bba-fb9c-49b6-bb7b-5554cd10c3bc": {
       "firstSeenAt": "2026-12-17T01:50:03.129Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "skills": [
@@ -60359,7 +60359,7 @@
     "5095f6a7-b426-492a-9279-978c88cb87ae": {
       "firstSeenAt": "2026-12-17T01:50:03.129Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "skills": [
@@ -60392,7 +60392,7 @@
     "33a5759f-4527-4fff-87cf-23875e1f3df5": {
       "firstSeenAt": "2026-12-17T01:50:03.129Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "d3046703-213d-447d-8261-7a6057c708ca": {
@@ -60478,7 +60478,7 @@
     "e88698de-2cc2-4664-a913-402c3ec9e6f9": {
       "firstSeenAt": "2026-12-17T01:50:03.129Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "skills": [
@@ -60508,7 +60508,7 @@
     "ed630fe4-1dba-4e5c-b050-e63d4a0628d9": {
       "firstSeenAt": "2026-12-17T01:50:03.129Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "3128349e-83eb-4367-a9d9-e1965ff305f4": {
@@ -60562,7 +60562,7 @@
     "a1b59a0c-a92c-4250-ac78-df897f85ed4a": {
       "firstSeenAt": "2026-12-17T10:10:18.211Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "skills": [
@@ -60586,13 +60586,13 @@
     "8a8235b9-0209-4902-835b-e388fcb5d70a": {
       "firstSeenAt": "2026-12-17T10:10:18.211Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "42f71950-206a-4ea6-af9e-bf17c0e6ceb5": {
       "firstSeenAt": "2026-12-17T10:10:18.211Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "skills": [
@@ -60639,7 +60639,7 @@
     "f5b09d18-9b94-4cce-b6c8-840474b2c52d": {
       "firstSeenAt": "2026-12-17T10:10:18.211Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "d3951cd3-3f6a-4824-81c1-7a07742e7b8b": {
@@ -60652,7 +60652,7 @@
     "c88f2475-ca40-43c0-a5d4-eec34a0d8d5e": {
       "firstSeenAt": "2026-12-17T10:10:18.211Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "skills": [
@@ -60722,7 +60722,7 @@
     "9b8c1081-f65f-499e-b357-e281fc2a4676": {
       "firstSeenAt": "2026-12-17T10:10:18.211Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-09-15T00:00:00.000Z",
       "skills": [
@@ -60746,8 +60746,8 @@
     "921e1cb2-1427-4a31-b163-872df75c61c8": {
       "firstSeenAt": "2026-12-17T10:10:18.211Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "skills": [
         "Algorithms",
@@ -60765,7 +60765,7 @@
     "86986b0a-d325-48fc-a76a-2a19e27b7677": {
       "firstSeenAt": "2026-12-17T10:10:18.211Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "skills": [
@@ -60789,7 +60789,7 @@
     "7a0f1059-a3fb-4142-ac5e-468981347313": {
       "firstSeenAt": "2026-12-17T10:10:18.211Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "skills": [
@@ -60808,8 +60808,8 @@
     "55821df9-e543-488c-bd8c-25cb8a2d01c9": {
       "firstSeenAt": "2026-12-17T10:10:18.211Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "skills": [
         "Algorithms",
@@ -60827,8 +60827,8 @@
     "0ce79688-8ef5-4ade-977c-c1f9f962eb71": {
       "firstSeenAt": "2026-12-17T10:10:18.211Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "skills": [
         "Algorithms",
@@ -60846,8 +60846,8 @@
     "0833e02a-b108-45fd-979b-26a8b08ffebb": {
       "firstSeenAt": "2026-12-17T10:10:18.211Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "skills": [
         "Algorithms",
@@ -60865,8 +60865,8 @@
     "030aed57-0dbd-4ea7-b5b6-8a988f47f20c": {
       "firstSeenAt": "2026-12-17T10:10:18.211Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "skills": [
         "Algorithms",
@@ -60884,7 +60884,7 @@
     "fb7193f4-7724-400b-ac54-e21afe9a3ef4": {
       "firstSeenAt": "2026-12-17T10:10:18.211Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "skills": [
@@ -60972,7 +60972,7 @@
     "803cedb0-a152-4f69-b47c-06849a829b3e": {
       "firstSeenAt": "2026-12-17T10:10:18.211Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-08-21T00:00:00.000Z",
       "skills": [
@@ -61095,7 +61095,7 @@
     "be6d6df3-6aff-4361-abb0-d7524155295d": {
       "firstSeenAt": "2026-12-17T17:58:16.310Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "C#",
@@ -61118,7 +61118,7 @@
     "7c4c8877-f7aa-4ed6-8084-c2056cb6ff48": {
       "firstSeenAt": "2026-12-17T17:58:16.310Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "skills": [
         "React",
@@ -61140,8 +61140,8 @@
     "c95b3149-7f49-44fc-995a-5563b09ade60": {
       "firstSeenAt": "2026-12-17T17:58:16.310Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
-      "lastStatus": "unverified",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "skills": [
         "C#",
@@ -61230,7 +61230,7 @@
     "f1a35b4e-b0c7-404f-8247-62deb4004156": {
       "firstSeenAt": "2026-12-17T22:17:50.608Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "skills": [
@@ -61366,7 +61366,7 @@
     "e00eb734-d3d5-4a15-9c78-18a0837c95c3": {
       "firstSeenAt": "2026-12-17T22:17:50.608Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "skills": [
@@ -61387,8 +61387,8 @@
     "89e7916d-4328-4fcd-8259-a7bbcfa1a6af": {
       "firstSeenAt": "2026-12-18T05:39:26.843Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "skills": [
         "Backend Development",
@@ -61411,7 +61411,7 @@
     "778872a2-e614-4302-b890-a0c9409c5f29": {
       "firstSeenAt": "2026-12-18T05:39:26.843Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "skills": [
@@ -61435,7 +61435,7 @@
     "87b86ebb-59fa-4558-977c-f13f2c841f14": {
       "firstSeenAt": "2026-12-18T05:39:26.843Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "skills": [
@@ -61556,19 +61556,19 @@
     "f0fecf84-d1b5-486a-98d3-f14ec0c10b3d": {
       "firstSeenAt": "2026-12-18T05:39:26.843Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "bd56bba8-0e52-4875-842d-95672f25f4b6": {
       "firstSeenAt": "2026-12-18T05:39:26.843Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "6ed3c38b-bd29-4731-a694-c33a7d299610": {
       "firstSeenAt": "2026-12-18T05:39:26.843Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "ccdddf21-e63b-47b2-9b27-10fffabb6a4d": {
@@ -61749,8 +61749,8 @@
     },
     "c248b9ca-7a06-4ade-8f6b-15c2a6b79435": {
       "firstSeenAt": "2026-12-19T00:43:46.078Z",
-      "strikes": 17,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 18,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed"
     },
     "61a42d62-3b68-4c6a-935a-1575709d088c": {
@@ -61774,8 +61774,8 @@
     "90e31c9e-69e7-4ead-868f-63da76ad3016": {
       "firstSeenAt": "2026-12-19T00:43:46.078Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "skills": [
         "JavaScript",
@@ -61814,7 +61814,7 @@
     "cb784dd2-d8f8-4aee-8384-e7e3a63749c4": {
       "firstSeenAt": "2026-12-19T00:43:46.078Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "skills": [
@@ -61859,7 +61859,7 @@
     "9515dde0-d47f-473e-81e6-47f171b801c6": {
       "firstSeenAt": "2026-12-19T00:43:46.078Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "skills": [
@@ -61875,7 +61875,7 @@
     "f1d70f0d-6453-47ed-b377-0c70e24ad6f5": {
       "firstSeenAt": "2026-12-19T00:43:46.078Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "skills": [
@@ -61896,8 +61896,8 @@
     },
     "39c06295-d245-4e76-903f-720467172103": {
       "firstSeenAt": "2026-12-19T00:43:46.078Z",
-      "strikes": 17,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 18,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed"
     },
     "f7555677-49f3-4da9-b5a7-19268ab74d4e": {
@@ -61985,7 +61985,7 @@
     "51d48261-01f8-4ec1-86ff-726615139a8c": {
       "firstSeenAt": "2026-12-19T00:43:46.078Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "b0de6a46-3dab-439b-90d2-2d58aa970133": {
@@ -62015,13 +62015,13 @@
     "af588d24-8d65-42a1-956d-3fb22507f1d7": {
       "firstSeenAt": "2026-12-19T00:43:46.078Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "160aed5f-e0b7-4db2-a430-f960ce73d55c": {
       "firstSeenAt": "2026-12-19T00:43:46.078Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "ce1d8d7a-38fb-40d8-8550-4a7f059a62ea": {
@@ -62340,7 +62340,7 @@
     "d91f917d-b78e-4f11-bcaf-7a10532a3a17": {
       "firstSeenAt": "2026-12-19T00:43:46.078Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "ec1d2ef9-2e6d-48d7-a98c-27e3533c16f3": {
@@ -62367,7 +62367,7 @@
     "bd7ada29-f71e-424e-8370-4d26909b6805": {
       "firstSeenAt": "2026-12-19T00:43:46.078Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "skills": [
@@ -62397,7 +62397,7 @@
     "fb7e00be-c06e-4da5-ac90-cfa59bc145fa": {
       "firstSeenAt": "2026-12-19T17:12:47.209Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "skills": [
@@ -62421,8 +62421,8 @@
     "caac545c-66f9-49ee-812a-fd09427bf227": {
       "firstSeenAt": "2026-12-19T17:12:47.209Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "skills": [
         "TypeScript",
@@ -62452,7 +62452,7 @@
     "1ebf7262-59a4-436a-b566-852705123aaa": {
       "firstSeenAt": "2026-12-21T00:31:48.490Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open",
       "publishedAt": "2026-12-20T21:33:57.268Z"
     },
@@ -62480,7 +62480,7 @@
     "a925781c-dc29-4ffc-8233-480e75567885": {
       "firstSeenAt": "2026-12-21T21:11:16.419Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "skills": [
@@ -62501,7 +62501,7 @@
     "aec81702-3c69-42aa-8d18-d847c755ec19": {
       "firstSeenAt": "2026-12-21T21:11:16.419Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "skills": [
@@ -62525,8 +62525,8 @@
     "39278745-825f-480d-8109-b3a56fef7157": {
       "firstSeenAt": "2026-12-21T21:11:16.419Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "skills": [
         "Agile",
@@ -62543,13 +62543,13 @@
     "22288233-d68f-4758-a8b0-7627bee39760": {
       "firstSeenAt": "2026-12-21T21:11:16.419Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open"
     },
     "fca66236-18d8-4d6c-bc7b-2ae5cc1b6e50": {
       "firstSeenAt": "2026-12-21T21:11:16.419Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open",
       "skills": [
         "JavaScript",
@@ -62583,14 +62583,14 @@
     "5cf23bbd-e524-47d1-bd16-396ff59b743d": {
       "firstSeenAt": "2026-12-21T21:11:16.419Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "912f8dfd-8fee-4a12-8ff3-cae7718ecec5": {
       "firstSeenAt": "2026-12-21T21:11:16.419Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
-      "lastStatus": "open",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "unverified",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "skills": [
         "C++",
@@ -62612,7 +62612,7 @@
     "308e63b6-4816-44e6-888d-d9ce68fabdef": {
       "firstSeenAt": "2026-12-21T21:11:16.419Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open",
       "publishedAt": "2026-12-21T17:28:31.582+00:00",
       "skills": [
@@ -62636,7 +62636,7 @@
     "401b8778-b65a-4b91-a0dd-a26190244dad": {
       "firstSeenAt": "2026-12-21T21:11:16.419Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open",
       "skills": [
         "Robotics"
@@ -62649,7 +62649,7 @@
     "45de1337-764e-4872-a702-770dfe1e4a04": {
       "firstSeenAt": "2026-12-21T21:11:16.419Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "skills": [
@@ -62673,7 +62673,7 @@
     "f060c63e-ef9c-48b0-8255-783d27279ad9": {
       "firstSeenAt": "2026-12-21T21:11:16.419Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "skills": [
@@ -62697,7 +62697,7 @@
     "7d191815-7db6-4de2-b45f-c91f3f346eb9": {
       "firstSeenAt": "2026-12-22T02:45:24.101Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "f5c33d66-895d-4911-89f6-3c6e190a633b": {
@@ -62839,7 +62839,7 @@
     "383c78ed-5add-4c89-ac47-4ad72c83d9d5": {
       "firstSeenAt": "2026-12-22T02:45:24.101Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "skills": [
@@ -63000,13 +63000,13 @@
     "43c4cc87-35f9-450e-8475-809343c44a05": {
       "firstSeenAt": "2026-12-22T10:31:28.783Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "b6461bf5-c633-4ae8-9f43-d3867628531b": {
       "firstSeenAt": "2026-12-22T19:28:47.093Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-22T00:00:00.000Z",
       "skills": [
@@ -63022,7 +63022,7 @@
     "7fbc30ef-6e06-4f82-8dcd-4f72cadc655b": {
       "firstSeenAt": "2026-12-22T19:28:47.093Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified",
       "publishedAt": "2026-12-22T00:00:00.000Z",
       "skills": [
@@ -63044,13 +63044,13 @@
     "cbcf3241-1e3a-4183-a257-b3dc437e9d00": {
       "firstSeenAt": "2026-12-23T01:29:39.217Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "89284ad4-64a5-4511-8de6-b7f81fabba79": {
       "firstSeenAt": "2026-12-23T01:29:39.217Z",
-      "strikes": 4,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "strikes": 5,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "closed"
     },
     "24fb4ac0-dc76-485b-8995-3655af4dd6e2": {
@@ -63080,25 +63080,25 @@
     "c383e0a7-a677-4277-bae2-f8c9e484b5ec": {
       "firstSeenAt": "2026-12-23T01:29:39.217Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "647e420b-c984-4efd-a98a-121c3fd5d505": {
       "firstSeenAt": "2026-12-23T01:29:39.217Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open"
     },
     "f82a9f29-9d04-4082-8584-c886e1f91265": {
       "firstSeenAt": "2026-12-23T01:29:39.217Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "ddd38f8e-afa0-4932-9a7c-7c82a2995e89": {
       "firstSeenAt": "2026-12-23T01:29:39.217Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open",
       "skills": [
         "C++",
@@ -63119,7 +63119,7 @@
     "2a7d3b7c-58c2-4ab0-a7d5-eff7af6fa264": {
       "firstSeenAt": "2026-12-23T01:29:39.217Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open",
       "publishedAt": "2026-12-22T16:57:55-05:00",
       "skills": [
@@ -63143,7 +63143,7 @@
     "656714f0-d110-4133-a1f4-b721d30da10e": {
       "firstSeenAt": "2026-12-23T01:29:39.217Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open",
       "publishedAt": "2026-12-22T16:49:22-05:00",
       "skills": [
@@ -63159,43 +63159,43 @@
     "d436c6e6-d816-44ff-bbdc-3ac270816638": {
       "firstSeenAt": "2026-12-23T01:29:39.217Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "79149403-796b-4740-82cb-c6bdfe62e985": {
       "firstSeenAt": "2026-12-23T01:29:39.217Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "2f738a0e-23c8-4541-b02d-a7e3c225935e": {
       "firstSeenAt": "2026-12-23T01:29:39.217Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "e1da9810-5117-41b1-81bf-dd2f0e047f7e": {
       "firstSeenAt": "2026-12-23T01:29:39.217Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open"
     },
     "f082c9e2-00a0-4f14-8c76-7e7e380d2a6e": {
       "firstSeenAt": "2026-12-23T01:29:39.217Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "e2813b69-1675-4ff4-b2d0-936fc8f99612": {
       "firstSeenAt": "2026-12-23T01:29:39.217Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open"
     },
     "e679ba09-13c0-4f48-846f-6f96bfa4b872": {
       "firstSeenAt": "2026-12-23T19:10:16.746Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open",
       "publishedAt": "2026-12-23T05:40:29.077+00:00",
       "skills": [
@@ -63213,7 +63213,7 @@
     "b7cd143c-9ae1-402e-9747-1158b475d3c2": {
       "firstSeenAt": "2026-12-23T19:10:16.746Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open",
       "skills": [
         "Security"
@@ -63224,7 +63224,7 @@
     "c89eb3ca-bd92-42a4-b24b-5ffe309b0502": {
       "firstSeenAt": "2026-12-23T19:10:16.746Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open",
       "skills": [
         "Security"
@@ -63235,7 +63235,7 @@
     "858cc8e0-9d59-420c-83fa-7b2401761216": {
       "firstSeenAt": "2026-12-23T19:10:16.746Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open",
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "skills": [
@@ -63258,7 +63258,7 @@
     "a0a02532-ec0f-424b-9525-a75261511079": {
       "firstSeenAt": "2026-12-23T19:10:16.746Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open",
       "publishedAt": "2026-12-23T08:17:04-05:00",
       "skills": [
@@ -63278,13 +63278,13 @@
     "7000d1c2-04f0-43d2-937f-4bc88f9e958d": {
       "firstSeenAt": "2026-12-23T19:10:16.746Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "9e3e2b90-6056-4a4f-a114-d3b7e500d02d": {
       "firstSeenAt": "2026-12-23T19:10:16.746Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-23T19:10:16.746Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "open",
       "skills": [
         "SQL",
@@ -63307,13 +63307,13 @@
     "f6792dea-a439-40a4-aa08-d61abb2e9288": {
       "firstSeenAt": "2026-12-24T01:35:54.212Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "f317928d-d840-4656-9f49-bd05e31ea766": {
       "firstSeenAt": "2026-12-24T01:35:54.212Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "0e10f751-04c0-4a44-a927-ae68435243ed": {
@@ -63326,13 +63326,13 @@
     "803ab087-6387-4851-9ff5-2027fd0ec429": {
       "firstSeenAt": "2026-12-24T01:35:54.212Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "c32e74c9-394b-4137-b10f-9b322f651fcc": {
       "firstSeenAt": "2026-12-24T01:35:54.212Z",
       "strikes": 0,
-      "lastVerifiedAt": "2026-12-24T01:35:54.212Z",
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
       "lastStatus": "unverified"
     },
     "8f655524-9453-4c27-8dad-18456eb31071": {
@@ -63374,6 +63374,61 @@
         "Analytical Skills",
         "Critical Thinking",
         "Problem Solving"
+      ],
+      "skillsVersion": 2
+    },
+    "6e218e60-e2d7-42ba-ad2d-90891778660c": {
+      "firstSeenAt": "2026-12-24T10:43:03.842Z",
+      "strikes": 0,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
+      "publishedAt": "2026-12-24T00:13:10.169Z"
+    },
+    "0c74a352-4296-467a-9bcb-81c9ed7c8465": {
+      "firstSeenAt": "2026-12-24T10:43:03.842Z",
+      "strikes": 0,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
+      "publishedAt": "2026-12-07T05:19:53.283+00:00",
+      "skills": [
+        "C++",
+        "Python",
+        "Linux",
+        "Robotics",
+        "Docker",
+        "Git",
+        "Data Analysis",
+        "Distributed Systems",
+        "Embedded Systems"
+      ],
+      "softSkills": [
+        "Communication",
+        "Problem Solving",
+        "Teamwork"
+      ],
+      "skillsVersion": 2
+    },
+    "6dd71018-be4f-4b4b-9a70-73db28cf8ee9": {
+      "firstSeenAt": "2026-12-24T10:43:03.842Z",
+      "strikes": 0,
+      "lastVerifiedAt": "2026-12-24T10:43:03.842Z",
+      "lastStatus": "open",
+      "publishedAt": "2026-11-20T17:42:05.585+00:00",
+      "skills": [
+        "C#",
+        "C++",
+        "CSS",
+        "JavaScript",
+        "Python",
+        "Docker",
+        "Git",
+        "GitLab",
+        "Frontend Development"
+      ],
+      "softSkills": [
+        "Mentorship",
+        "Collaboration",
+        "Documentation"
       ],
       "skillsVersion": 2
     }
