@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-27T13:41:46.619Z",
+  "generatedAt": "2026-12-27T19:53:43.538Z",
   "sourceRepo": "Summer2027-Internships",
   "counts": {
-    "upstreamTotal": 18888,
-    "afterActive": 5724,
-    "afterDegree": 5718,
+    "upstreamTotal": 18886,
+    "afterActive": 5725,
+    "afterDegree": 5719,
     "afterCategory": 1657,
     "afterCycle": 1379,
-    "verifiedOpen": 959,
-    "unverified": 394,
+    "verifiedOpen": 1116,
+    "unverified": 237,
     "closedRemoved": 26,
     "emitted": 1353,
-    "withSkills": 999
+    "withSkills": 1001
   },
   "tiers": {
     "T1": 292,
@@ -19,50 +19,49 @@
     "T3": 684
   },
   "verification": {
-    "attempted": 497,
+    "attempted": 1302,
     "byAdapter": {
       "cache": {
-        "open": 882,
+        "open": 77,
         "closed": 0,
         "unknown": 0
       },
       "greenhouse": {
-        "open": 1,
+        "open": 132,
         "closed": 0,
         "unknown": 3
       },
       "ashby": {
-        "open": 0,
+        "open": 99,
         "closed": 1,
         "unknown": 0
       },
-      "generic": {
-        "open": 29,
-        "closed": 24,
-        "unknown": 127
+      "lever": {
+        "open": 44,
+        "closed": 0,
+        "unknown": 0
       },
       "smartrecruiters": {
-        "open": 0,
+        "open": 11,
         "closed": 1,
         "unknown": 0
       },
       "workday": {
-        "open": 47,
+        "open": 249,
         "closed": 0,
-        "unknown": 264
+        "unknown": 107
+      },
+      "generic": {
+        "open": 504,
+        "closed": 24,
+        "unknown": 127
       }
     },
-    "durationMs": 250934,
-    "skippedFresh": 882
+    "durationMs": 302867,
+    "skippedFresh": 77
   },
   "diff": {
-    "newIds": [
-      "38199247-7e32-464c-855d-a7f04cf83905",
-      "326ab59d-8d31-46c9-a7ce-64c81a4614e0",
-      "95458288-f6aa-4456-af8c-1e335478c3cb",
-      "25c61361-a832-45f9-85f8-46bfb5d38014",
-      "88ffd4ee-2656-40f0-9bcd-9d7e37b07e72"
-    ],
+    "newIds": [],
     "closedIds": [
       "1795d6df-fcca-45dc-836d-41a82dc36894",
       "59b37959-7280-4f60-aad9-0c9a3265acc7",
