@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-30T23:49:24.267Z",
+  "generatedAt": "2026-12-31T06:55:41.620Z",
   "sourceRepo": "Summer2027-Internships",
   "counts": {
-    "upstreamTotal": 19040,
-    "afterActive": 5833,
-    "afterDegree": 5826,
-    "afterCategory": 1689,
-    "afterCycle": 1411,
-    "verifiedOpen": 1048,
-    "unverified": 314,
-    "closedRemoved": 49,
-    "emitted": 1362,
-    "withSkills": 1002
+    "upstreamTotal": 19064,
+    "afterActive": 5845,
+    "afterDegree": 5838,
+    "afterCategory": 1692,
+    "afterCycle": 1414,
+    "verifiedOpen": 1096,
+    "unverified": 270,
+    "closedRemoved": 48,
+    "emitted": 1366,
+    "withSkills": 997
   },
   "tiers": {
     "T1": 295,
-    "T2": 397,
-    "T3": 719
+    "T2": 396,
+    "T3": 723
   },
   "verification": {
-    "attempted": 442,
+    "attempted": 377,
     "byAdapter": {
       "cache": {
-        "open": 969,
+        "open": 1037,
         "closed": 0,
         "unknown": 0
       },
@@ -37,9 +37,9 @@
         "unknown": 0
       },
       "generic": {
-        "open": 8,
-        "closed": 46,
-        "unknown": 129
+        "open": 7,
+        "closed": 45,
+        "unknown": 130
       },
       "smartrecruiters": {
         "open": 0,
@@ -47,27 +47,37 @@
         "unknown": 0
       },
       "workday": {
-        "open": 71,
+        "open": 51,
         "closed": 0,
-        "unknown": 182
+        "unknown": 137
+      },
+      "lever": {
+        "open": 1,
+        "closed": 0,
+        "unknown": 0
       }
     },
-    "durationMs": 237225,
-    "skippedFresh": 969
+    "durationMs": 225450,
+    "skippedFresh": 1037
   },
   "diff": {
     "newIds": [
-      "01aec8d7-abfb-455f-9cc3-b72b573009cd",
-      "894006df-3055-41aa-8e5c-6758a4437462",
-      "93cdaf7f-b8e8-4c02-94b0-9e6748e51738",
-      "6a9c543f-25ba-4584-b576-e3b71e9c2a8a",
-      "2c3cf9d1-3b56-4cf6-8045-5683873375d1",
-      "f5473b6e-8945-4a40-95e8-806380cd1ed8",
-      "b8f005da-555e-4f44-ad40-f507db5e90c5",
-      "d60a55b3-d538-4f21-8cad-dc56bdae43bf"
+      "b4e2e050-691f-4833-8da0-0b725c8c0f22",
+      "17e49b72-7e03-4470-816a-a11c429da29f",
+      "e28b8456-aceb-4d3f-a2d1-1a392af73e9b",
+      "e234de69-adbb-43d8-9fe5-28eba50f4684",
+      "c1415779-2b4d-416f-9c37-976ec0018cb0",
+      "3bb051b5-e9d5-4841-b141-2d4dc1b352eb",
+      "c3529687-66e8-4c55-9c5d-35beab0c0961",
+      "a8f6c263-28c5-4e3c-ab52-f4e2479afe78",
+      "5eb85055-c98d-4807-a6fc-f01ba93a2a6b",
+      "60c3ad1d-cd5f-4abe-8811-0297676946e9",
+      "aa6b07b0-1ce8-479c-be11-5e8b9af7ebbb",
+      "051836d2-5b1b-4a97-82e2-8ff2a87f4f1b",
+      "3b3ae4dc-5c7c-4855-8ddf-53759758e6b5",
+      "063db295-6cfc-4baf-8543-225cfb7c7dc8"
     ],
     "closedIds": [
-      "f06b088f-b45f-4daa-a9f2-f680f36623f0",
       "1795d6df-fcca-45dc-836d-41a82dc36894",
       "59b37959-7280-4f60-aad9-0c9a3265acc7",
       "6f0ac1d2-020c-4403-bbe7-85b5e31d912d",
@@ -118,19 +128,26 @@
       "6e181a01-1756-416e-94be-95dd8b21867a"
     ],
     "closedUpstreamIds": [
-      "daca505e-1cf5-47ca-93a8-4d2e84ff658c",
-      "46f334fc-c4fd-46ce-87c9-867983a2397f",
-      "07fa3ffd-e710-430b-b375-70c3bfd7b64a",
-      "598f7d86-9ae9-4217-9a5c-b8cdda8d7431",
-      "94a30c63-9e16-4706-b9bb-9713c9b0afd0"
+      "09b5bee1-e167-4a3e-a60a-e452fa9686d3",
+      "4697bb13-acc9-434d-91d4-4787cc82510c",
+      "0020fd6d-343e-4c17-ab41-a9d3d7c6c648",
+      "3e811bdb-1ce3-43d7-a618-e245b46faddf",
+      "467d5f13-7617-4683-a767-6f2732f8a20b",
+      "049e71f8-3beb-4b14-8569-e8b0ff0394a6",
+      "46632f33-2608-46f0-842c-d3642f35ebac",
+      "ed7434b9-376e-4899-b642-573225c9c7c9",
+      "1b959d61-7151-4278-abe6-8493db351b1c",
+      "6bc80222-b5a6-4470-a96e-7441ded14c6c"
     ],
-    "pastTermIds": [],
+    "pastTermIds": [
+      "b0a42e09-b82d-47a1-9ef7-123014b6678d"
+    ],
     "otherRemovedIds": []
   },
   "byLevel": {
-    "undergrad": 1290,
-    "masters": 466,
-    "phd": 112
+    "undergrad": 1295,
+    "masters": 468,
+    "phd": 113
   },
   "cycleTerms": [
     "Fall 2027",
