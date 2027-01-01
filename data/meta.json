@@ -1,70 +1,68 @@
 {
-  "generatedAt": "2027-01-01T17:37:06.943Z",
+  "generatedAt": "2027-01-01T23:53:42.471Z",
   "sourceRepo": "Summer2027-Internships",
   "counts": {
-    "upstreamTotal": 19010,
-    "afterActive": 5766,
-    "afterDegree": 5759,
-    "afterCategory": 1666,
-    "afterCycle": 1388,
-    "verifiedOpen": 948,
-    "unverified": 391,
+    "upstreamTotal": 18970,
+    "afterActive": 5765,
+    "afterDegree": 5758,
+    "afterCategory": 1667,
+    "afterCycle": 1389,
+    "verifiedOpen": 985,
+    "unverified": 355,
     "closedRemoved": 49,
-    "emitted": 1339,
+    "emitted": 1340,
     "withSkills": 981
   },
   "tiers": {
     "T1": 291,
     "T2": 382,
-    "T3": 715
+    "T3": 716
   },
   "verification": {
-    "attempted": 505,
+    "attempted": 1324,
     "byAdapter": {
       "cache": {
-        "open": 883,
+        "open": 65,
         "closed": 0,
         "unknown": 0
       },
       "greenhouse": {
-        "open": 0,
+        "open": 131,
         "closed": 0,
         "unknown": 3
       },
       "ashby": {
-        "open": 0,
+        "open": 98,
         "closed": 1,
         "unknown": 0
       },
-      "generic": {
-        "open": 10,
-        "closed": 46,
-        "unknown": 130
+      "lever": {
+        "open": 45,
+        "closed": 0,
+        "unknown": 0
       },
       "smartrecruiters": {
-        "open": 0,
+        "open": 10,
         "closed": 2,
         "unknown": 0
       },
-      "lever": {
-        "open": 1,
-        "closed": 0,
-        "unknown": 0
-      },
       "workday": {
-        "open": 54,
+        "open": 107,
         "closed": 0,
-        "unknown": 258
+        "unknown": 221
+      },
+      "generic": {
+        "open": 529,
+        "closed": 47,
+        "unknown": 130
       }
     },
-    "durationMs": 240897,
-    "skippedFresh": 883
+    "durationMs": 304621,
+    "skippedFresh": 65
   },
   "diff": {
     "newIds": [
-      "c593c83f-767e-418e-a4c1-2099e353db44",
-      "e3350007-dddb-48f5-a4b5-db77fe2edeb1",
-      "29d31f2c-0bd6-4ee9-9614-b0e230a67e1e"
+      "945e24f1-cbc3-4669-a94e-dbe297c21c5e"
     ],
     "closedIds": [
       "1795d6df-fcca-45dc-836d-41a82dc36894",
@@ -117,22 +115,12 @@
       "6e181a01-1756-416e-94be-95dd8b21867a",
       "89091744-a2ad-4c70-833c-5523ab61774e"
     ],
-    "closedUpstreamIds": [
-      "aa6b07b0-1ce8-479c-be11-5e8b9af7ebbb",
-      "76b86393-6db4-4830-83c9-d5fcd956acda",
-      "858cc8e0-9d59-420c-83fa-7b2401761216",
-      "e10700ed-07bd-4666-9565-50a5700c7335",
-      "6f069745-31e1-45f2-af36-bde65c0a7d96",
-      "68caa801-ba48-4584-94dd-655e4aa29e97",
-      "91e76e3c-b141-4d2f-b55a-18741a8609c2",
-      "5e4b67d5-87fe-484c-8db3-279875da5bce",
-      "942d59a4-d3cc-440a-abfd-64e521a978c1"
-    ],
+    "closedUpstreamIds": [],
     "pastTermIds": [],
     "otherRemovedIds": []
   },
   "byLevel": {
-    "undergrad": 1269,
+    "undergrad": 1270,
     "masters": 458,
     "phd": 110
   },
